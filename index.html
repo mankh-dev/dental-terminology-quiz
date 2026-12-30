@@ -331,6 +331,10 @@ h1{font-size:28px;margin:0 0 2px}
 .star.pop svg{animation:starpop .5s cubic-bezier(.2,1.5,.4,1)}
 .spark{animation:sparkfly 1.25s cubic-bezier(.15,.7,.3,1) forwards}
 @keyframes sparkfly{0%{opacity:1;transform:translate(-50%,-50%) scale(1.1)}65%{opacity:.75;transform:translate(calc(-50% + var(--dx)),calc(-50% + var(--dy))) scale(.55)}100%{opacity:0;transform:translate(calc(-50% + var(--dx) * 1.25),calc(-50% + var(--dy) * 1.25)) scale(.2)}}
+
+.credit{display:flex;align-items:center;justify-content:flex-start;gap:9px}
+.opensn{opacity:.55;font-size:11px;letter-spacing:.01em}
+.opensn:not(:empty)::before{content:"·";margin-right:9px;opacity:.8}
 </style>
 </head>
 <body>
@@ -555,6 +559,23 @@ function verseBlock(){
   return v;
 }
 
+
+var OPENS = null;
+(function(){
+  try {
+    fetch("https://abacus.jasoncameron.dev/hit/mankh-dental/opens", {cache:"no-store"})
+      .then(function(r){ return r.json(); })
+      .then(function(d){
+        if (d && typeof d.value === "number") {
+          OPENS = d.value;
+          var n = document.getElementById("opensLine");
+          if (n) n.textContent = OPENS + " opens";
+        }
+      })
+      .catch(function(){});
+  } catch(e){}
+})();
+
 function showStart(){
   state.run = null;
   app.innerHTML = "";
@@ -636,7 +657,12 @@ function showStart(){
   rev.appendChild(revrow);
   s.appendChild(rev);
 
-  s.appendChild(el("div", "credit", "Made By Rokaya Khalefa :)"));
+  var cred = el("div", "credit", "Made By Rokaya Khalefa :)");
+  var opens = el("span", "opensn", "");
+  opens.id = "opensLine";
+  if (OPENS !== null) opens.textContent = OPENS + " opens";
+  cred.appendChild(opens);
+  s.appendChild(cred);
   app.appendChild(s);
   var tot = totalQuestions(), sel = selectedTotal();
   if (sig() === "none") sub.textContent = "Tick at least one difficulty";
