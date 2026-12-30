@@ -771,5 +771,73 @@ window.__quiz = { data: DATA, state: state, hist: hist };
 showStart();
 })();
 </script>
+
+<style id="dhikr-style">
+#dhikrCard{
+  position:fixed; left:50%; top:58px; z-index:2147483000;
+  transform:translate(-50%,-160%); opacity:0; pointer-events:none;
+  max-width:min(86vw,360px); width:max-content;
+  background:var(--surface); color:var(--text);
+  border:1px solid var(--line); border-radius:14px;
+  padding:8px 14px; box-shadow:0 10px 28px rgba(0,0,0,.20);
+  font-family:"Verse Naskh",serif; font-size:16px; line-height:1.55;
+  text-align:center; direction:rtl;
+  transition:transform .45s cubic-bezier(.2,.8,.2,1), opacity .45s ease;
+}
+#dhikrCard.show{ transform:translate(-50%,0); opacity:1; pointer-events:auto; cursor:pointer; }
+@media (prefers-reduced-motion: reduce){
+  #dhikrCard{ transition:none; }
+}
+</style>
+<script>
+(function(){
+  var ADHKAR = [
+    "سبحان الله وبحمده، سبحان الله العظيم",
+    "لا إله إلا الله وحده لا شريك له، له الملك وله الحمد وهو على كل شيء قدير",
+    "أستغفر الله العظيم وأتوب إليه",
+    "اللهم صلِّ وسلِّم على نبينا محمد",
+    "سبحان الله، والحمد لله، ولا إله إلا الله، والله أكبر",
+    "لا حول ولا قوة إلا بالله",
+    "حسبي الله ونعم الوكيل",
+    "ربِّ زدني علمًا",
+    "اللهم إني أسألك العفو والعافية",
+    "لا إله إلا أنت سبحانك إني كنت من الظالمين"
+  ];
+  var card = null, idx = 0, hideTimer = null;
+
+  function hide(){
+    if(!card) return;
+    card.classList.remove("show");
+    if(hideTimer){ clearTimeout(hideTimer); hideTimer = null; }
+  }
+
+  function show(){
+    if(!card) return;
+    card.textContent = ADHKAR[idx % ADHKAR.length];
+    idx++;
+    card.classList.add("show");
+    if(hideTimer) clearTimeout(hideTimer);
+    hideTimer = setTimeout(hide, 9000);
+  }
+
+  function init(){
+    if(document.getElementById("dhikrCard")) return;
+    card = document.createElement("div");
+    card.id = "dhikrCard";
+    card.setAttribute("role","status");
+    card.setAttribute("aria-live","polite");
+    card.addEventListener("click", hide);
+    document.body.appendChild(card);
+    setTimeout(show, 15000);
+    setInterval(show, 5 * 60 * 1000);
+  }
+
+  if(document.readyState === "loading"){
+    document.addEventListener("DOMContentLoaded", init);
+  } else {
+    init();
+  }
+})();
+</script>
 </body>
 </html>
