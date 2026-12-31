@@ -1,0 +1,265 @@
+[
+ {
+  "id": "bq1",
+  "name": "Quiz 1",
+  "desc": "5 questions · answers from the book",
+  "items": [
+   {
+    "q": "Which of the following is human's deciduous dental formula.",
+    "g": "Quiz 1",
+    "o": [
+     "I 2/2 C 1/1 M 2/2",
+     "I 2/2 C1/1 M 3/3",
+     "I 2/2 C 1/1 PM 2/2 M 3/3",
+     "I 2/2 C 1/1 PM 1/1 M 1/1"
+    ],
+    "k": 0,
+    "explanation": "Book p7 gives the deciduous formula as I = 2/2 C = 1/1 M = 2/2, with no premolars; the permanent formula is the one that adds PM 2/2 and a third molar."
+   },
+   {
+    "q": "The ugly duckling stage is a period of",
+    "g": "Quiz 1",
+    "o": [
+     "Primary dentation from 6 months to 6 years",
+     "Mixed dentation from 3years to 6 years.",
+     "Mixed dentation from 6years to 12 years",
+     "Permanent dentation after 12 years."
+    ],
+    "k": 2,
+    "explanation": "Book p4: the mixed dentition period “lasts from about 6 to 12 years of age and ends when all the deciduous teeth have been shed”; recording 3 opens the lower central lecture with the same 6-to-12 range."
+   },
+   {
+    "q": "The ugly duckling stage is a period of",
+    "g": "Quiz 1",
+    "o": [
+     "Primary dentation from 6 months to 6 years",
+     "Mixed dentation from 3years to 6 years.",
+     "Mixed dentation from 6years to 12 years",
+     "Permanent dentation after 12 years."
+    ],
+    "k": 2,
+    "explanation": "The form repeats question 2 word for word with the same four options, so the answer is the same: book p4, the mixed dentition period runs from about 6 to 12 years. Note: this is the duplicate the form carries as questions 2 and 3; both are kept and answered here, in the form's own order."
+   },
+   {
+    "q": "According to the two-digit system, 81 & 53 referred to:",
+    "g": "Quiz 1",
+    "o": [
+     "Upper right deciduous central incisor &lower left permanent 3rd molar.",
+     "Upper right 2nd premolar & lower right deciduous canine.",
+     "Lower right deciduous central incisor & upper right deciduous canine",
+     "Upper left permanent central incisor & upper right deciduous canine."
+    ],
+    "k": 2,
+    "explanation": "Book p9: the first digit is the quadrant (5 upper right, 6 upper left, 7 lower left, 8 lower right) and the second digit is the tooth in it, 1 to 5 for the primary teeth — so 81 is the lower right deciduous central and 53 the upper right deciduous canine."
+   },
+   {
+    "q": "According to the two-digit system 55 refers to",
+    "g": "Quiz 1",
+    "o": [
+     "Upper right second premolar.",
+     "Upper right second deciduous molar.",
+     "Lower left permanent first molar.",
+     "Upper left second deciduous molar."
+    ],
+    "k": 1,
+    "explanation": "Book p9: 5 is the upper right quadrant and the second digit 5 is the second deciduous molar, so 55 is the upper right second deciduous molar."
+   }
+  ]
+ },
+ {
+  "id": "bq2",
+  "name": "Quiz 2",
+  "desc": "5 questions · multiple choice",
+  "items": [
+   {
+    "q": "The incisal angles of the upper central incisor are",
+    "g": "Quiz 2",
+    "o": [
+     "Both angles are sharp.",
+     "Both angles are rounded.",
+     "The mesioincisal angle is sharp while the distoincisal angle is rounded.",
+     "The mesioincisal angle is rounded while the distoincisal is sharp."
+    ],
+    "k": 2,
+    "explanation": "Book p26, on the maxillary central incisor: “The mesial incisal angle is relatively sharp, the distal incisal angle rounded.”"
+   },
+   {
+    "q": "The height of contour of the labial surface of the anterior teeth is present at",
+    "g": "Quiz 2",
+    "o": [
+     "mesial third.",
+     "incisal third.",
+     "middle third.",
+     "cervical third."
+    ],
+    "k": 3,
+    "explanation": "Recording 3 fixes the labial crest of curvature — the height of contour — at the junction between the cervical third and the middle third, and book p27 has the labial surface convex “especially toward the cervical third”. Note: he puts the labial crest of curvature on the line between the cervical and middle thirds, and cervical third is the option whose upper edge is exactly that line; middle third would be the other reading of his sentence, cervical third is the textbook one and the option he most likely wants."
+   },
+   {
+    "q": "The most characteristic feature of the permanent maxillary lateral incisor is",
+    "g": "Quiz 2",
+    "o": [
+     "Palato-gingival groove",
+     "single root",
+     "conical-shaped root",
+     "labial ridge"
+    ],
+    "k": 0,
+    "explanation": "Recording 2 names the palato-gingival groove as the lateral's characteristic feature and says it is the only tooth that has it; book p34 describes the same groove."
+   },
+   {
+    "q": "the most characteristic feature of maxillary central incisor is",
+    "g": "Quiz 2",
+    "o": [
+     "m-shaped fossa",
+     "v-shaped fossa",
+     "cervical ridge",
+     "mamelons"
+    ],
+    "k": 0,
+    "explanation": "Recording 3, going round the characteristic feature of each tooth: asked what marks out the upper central, the doctor answers M-shaped fossa — “the only one whose fossa is M-shaped” — and gives the lateral the V-shaped fossa."
+   },
+   {
+    "q": "the suitable extraction movement for maxillary central incisor is",
+    "g": "Quiz 2",
+    "o": [
+     "rotation movement",
+     "figure of eight",
+     "palatal",
+     "horizontal"
+    ],
+    "k": 0,
+    "explanation": "Recording 2: “the extraction movement of the upper central — how was it extracted? rotation movement: the root is cylindrical and straight, the apex blunted.”"
+   }
+  ]
+ },
+ {
+  "id": "bq3",
+  "name": "Quiz 3",
+  "desc": "5 questions · multiple choice",
+  "items": [
+   {
+    "q": "The lingual fossa of mandibular anterior teeth when compared to the maxillary anterior is",
+    "g": "Quiz 3",
+    "o": [
+     "convex.",
+     "the same.",
+     "more concave.",
+     "less concave."
+    ],
+    "k": 2,
+    "explanation": "The doctor's own key on the form marks this question C, more concave, so that is the answer he will mark. Note: recording 7 says the mandibular canine's fossae are shallower than the maxillary canine's, but that sentence is about the canine, not the incisors, so it does not carry over to this question; the book never compares the two arches' lingual fossae either, which is why the form's key is the only thing that settles it."
+   },
+   {
+    "q": "The most characteristic feature of the lower lateral incisor is",
+    "g": "Quiz 3",
+    "o": [
+     "Distal twist",
+     "Two roots",
+     "labial ridge",
+     "lighter in color than the central one"
+    ],
+    "k": 0,
+    "explanation": "Recording 3: “the very important characteristic feature of the lower lateral, not found in any other tooth, is distal twisting” — the mesial part stays straight and the crown turns lingually past the midline."
+   },
+   {
+    "q": "The incisal angles of the permanent mandibular central incisor are",
+    "g": "Quiz 3",
+    "o": [
+     "Both angles are sharp.",
+     "Both angles are rounded.",
+     "The mesioincisal angle is sharp while the distoincisal angle is rounded.",
+     "The mesioincisal angle is rounded while the distoincisal is sharp."
+    ],
+    "k": 0,
+    "explanation": "Recording 3 describes the lower central as the symmetrical tooth: both contact areas sit on the incisal line, both outlines are straight and equal, so the two incisal angles are equal and sharp — the sharp mesial with the rounded distal is the lateral, not the central."
+   },
+   {
+    "q": "The most symmetrical tooth in the oral cavity is",
+    "g": "Quiz 3",
+    "o": [
+     "Maxillary central incisor",
+     "Maxillary lateral incisor",
+     "Mandibular central incisor",
+     "Mandibular lateral incisor"
+    ],
+    "k": 2,
+    "explanation": "Recording 3: the lower central is “the most symmetrical tooth”, because its mesial and distal contact areas are at the same level and its mesial and distal outlines are equal, so a midline divides it into two identical halves."
+   },
+   {
+    "q": "The smallest tooth in the oral cavity is",
+    "g": "Quiz 3",
+    "o": [
+     "Maxillary central incisor",
+     "Maxillary lateral incisor",
+     "Mandibular central incisor",
+     "Mandibular lateral incisor"
+    ],
+    "k": 2,
+    "explanation": "Book p40: “the mandibular central incisor is the smallest tooth in the dental arches”; recording 3 calls it the smallest tooth in the oral cavity, every measurement of it small."
+   }
+  ]
+ },
+ {
+  "id": "bq4",
+  "name": "Quiz 4",
+  "desc": "4 multiple choice + 1 short answer",
+  "items": [
+   {
+    "q": "The palatal surface of the maxillary canine is characterized by the presence of",
+    "g": "Quiz 4",
+    "o": [
+     "One fossa.",
+     "Two fossae.",
+     "Three fossae.",
+     "Four fossae."
+    ],
+    "k": 1,
+    "explanation": "Recording 6, on the palatal aspect of the maxillary canine: “as for the fossa, I have two — a mesial fossa and a distal fossa”, divided by the palatal ridge."
+   },
+   {
+    "q": "What is the longest tooth in the oral cavity?",
+    "g": "Quiz 4",
+    "o": [
+     "Mandibular canine.",
+     "Mandibular lateral incisor.",
+     "Maxillary Canine.",
+     "Maxillary central incisor."
+    ],
+    "k": 2,
+    "explanation": "Recording 6 gives the upper canine the nickname “the longest tooth in the oral cavity”, and book p49 says the canines are the longest teeth in the mouth, with the maxillary root usually the longest of any root."
+   },
+   {
+    "q": "The characteristic feature of mandibular canine is",
+    "g": "Quiz 4",
+    "o": [
+     "Short lingual ridge.",
+     "Prominent labial ridge.",
+     "Pointed cusp tip.",
+     "Deep labial developmental depression."
+    ],
+    "k": 0,
+    "explanation": "Recording 7: the mandibular canine's lingual ridge is poorly developed, does not reach the cingulum and leaves the fossa shallow and often undivided; he adds that its labial ridge is the not-prominent one and its developmental depressions the shallow ones, which rules out the other three options."
+   },
+   {
+    "q": "Which tooth is representing the personality?",
+    "g": "Quiz 4",
+    "o": [
+     "Mandibular canine.",
+     "Mandibular central incisor.",
+     "Maxillary canine.",
+     "Maxillary lateral incisor."
+    ],
+    "k": 2,
+    "explanation": "Recording 1 pairs each upper anterior tooth with a trait: the upper central with the face, the upper lateral with gender, and the canine with the patient's personality — a prominent, pointed canine on the hard character and a tucked-in one on the gentle. Note: he says “the canine” without naming the arch, and the three traits are given in one run over the upper teeth, which is why the upper canine is the pick."
+   },
+   {
+    "q": "Write a short note about the canine eminence functions?",
+    "g": "Quiz 4 · short answer",
+    "a": 1,
+    "explanationLabel": "Model answer",
+    "explanation": "The canine eminence is the bony ridge over the labial portion of the canine root. It is not on the tooth itself. Its functions, in the doctor's order: it forms the corner of the mouth; it gives support to the facial musculature; and through that support it holds the facial expression, the line of the smile and the line of the cheek. Losing the canine resorbs the eminence, and the corner of the mouth falls in. Where it comes from: book p51 gives the eminence its cosmetic value, the foundation that keeps the corners of the mouth and the natural expression; recording 6 defines it as the bony ridge over the medial portion of the canine root and lists the same three functions, adding that the eminence resorbs once the canine is lost. This question was not graded on the form."
+   }
+  ]
+ }
+]

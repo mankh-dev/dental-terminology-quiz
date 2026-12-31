@@ -1,0 +1,3651 @@
+{
+ "parts": [
+  {
+   "id": "p1",
+   "name": "Introduction to dental anatomy",
+   "desc": "DDA101",
+   "items": [
+    {
+     "q": "How many teeth are in the permanent dentition when none is congenitally missing?",
+     "o": [
+      "32",
+      "30",
+      "28",
+      "36"
+     ],
+     "k": "A",
+     "explanation": "His text: the completed permanent dentition consists of 32 teeth if none is congenitally missing.",
+     "lv": "e"
+    },
+    {
+     "q": "The first teeth of the deciduous dentition begin to appear in the mouth at a mean age of:",
+     "o": [
+      "3 months",
+      "6 months",
+      "12 months",
+      "9 months"
+     ],
+     "k": "B",
+     "explanation": "The first tooth appears at a mean age of 6 months, the last at 28 ± 4 months.",
+     "lv": "m"
+    },
+    {
+     "q": "The deciduous dentition remains intact until about:",
+     "o": [
+      "4 years",
+      "8 years",
+      "6 years",
+      "10 years"
+     ],
+     "k": "C",
+     "explanation": "It remains intact, barring caries or trauma, until the child is about 6 years of age.",
+     "lv": "m"
+    },
+    {
+     "q": "The mixed dentition period lasts from about:",
+     "o": [
+      "12 to 18 years",
+      "4 to 8 years",
+      "8 to 14 years",
+      "6 to 12 years"
+     ],
+     "k": "D",
+     "explanation": "The transition period lasts from about 6 to 12 years and ends when all deciduous teeth are shed.",
+     "lv": "m"
+    },
+    {
+     "q": "The permanent dentition is complete, apart from the third molars, at about:",
+     "o": [
+      "14 to 15 years",
+      "18 to 21 years",
+      "10 to 11 years",
+      "12 to 13 years"
+     ],
+     "k": "A",
+     "explanation": "It is complete at about 14 to 15 years, except for the third molars, completed at 18 to 25 years.",
+     "lv": "m"
+    },
+    {
+     "q": "The term deciduous in dental anatomy means:",
+     "o": [
+      "The teeth that never fall out",
+      "The teeth that fall out and are replaced",
+      "The third molars",
+      "The teeth of the lower jaw only"
+     ],
+     "k": "B",
+     "explanation": "Deciduous marks the first dentition, which is shed and replaced by the permanent teeth.",
+     "lv": "e"
+    },
+    {
+     "q": "Mandibular refers to:",
+     "o": [
+      "The upper jaw",
+      "The palate",
+      "The lower jaw",
+      "The cheek side"
+     ],
+     "k": "C",
+     "explanation": "Mandibular refers to the lower jaw, or mandible; maxillary to the upper jaw.",
+     "lv": "e"
+    },
+    {
+     "q": "The dental formula for the permanent dentition, one side only, is:",
+     "o": [
+      "I 1/1, C 1/1, P 2/2, M 3/3",
+      "I 2/2, C 1/1, P 3/3, M 2/2",
+      "I 2/2, C 2/2, P 2/2, M 3/3",
+      "I 2/2, C 1/1, P 2/2, M 3/3"
+     ],
+     "k": "D",
+     "explanation": "The permanent formula is two incisors, one canine, two premolars and three molars per side.",
+     "lv": "m"
+    },
+    {
+     "q": "The dental formula for the deciduous dentition, one side only, is:",
+     "o": [
+      "I 2/2, C 1/1, M 2/2",
+      "I 1/1, C 1/1, M 2/2",
+      "I 2/2, C 1/1, M 3/3",
+      "I 2/2, C 1/1, P 2/2"
+     ],
+     "k": "A",
+     "explanation": "The deciduous side has two incisors, one canine and two molars; there are no premolars.",
+     "lv": "m"
+    },
+    {
+     "q": "In the universal system, the permanent maxillary right third molar is tooth number:",
+     "o": [
+      "32",
+      "1",
+      "8",
+      "16"
+     ],
+     "k": "B",
+     "explanation": "Universal permanent numbering starts at 1 with the maxillary right third molar and runs to 32.",
+     "lv": "m"
+    },
+    {
+     "q": "In the universal system, the permanent mandibular right third molar is tooth number:",
+     "o": [
+      "16",
+      "24",
+      "32",
+      "17"
+     ],
+     "k": "C",
+     "explanation": "Numbering runs 1 to 16 in the maxilla, then 17 to 32 from the mandibular left to the mandibular right third molar.",
+     "lv": "m"
+    },
+    {
+     "q": "In the universal system, the permanent mandibular left central incisor is tooth number:",
+     "o": [
+      "9",
+      "25",
+      "17",
+      "24"
+     ],
+     "k": "D",
+     "explanation": "The mandibular arch runs 17 (left third molar) to 24 (left central incisor).",
+     "lv": "m"
+    },
+    {
+     "q": "The universal system for the primary dentition uses:",
+     "o": [
+      "Uppercase letters A to T",
+      "Palmer brackets",
+      "Two digits per tooth",
+      "Numbers 1 to 20"
+     ],
+     "k": "A",
+     "explanation": "Primary teeth are lettered A to T, beginning with the maxillary right second molar.",
+     "lv": "m"
+    },
+    {
+     "q": "In the two-digit system, the first digit indicates:",
+     "o": [
+      "The tooth number within the quadrant",
+      "The quadrant",
+      "The root number",
+      "The arch only"
+     ],
+     "k": "B",
+     "explanation": "The first digit is the quadrant, 1 to 4 permanent and 5 to 8 primary; the second digit is the tooth in it.",
+     "lv": "e"
+    },
+    {
+     "q": "In the two-digit system, the permanent upper left central incisor is:",
+     "o": [
+      "22",
+      "51",
+      "21",
+      "11"
+     ],
+     "k": "C",
+     "explanation": "Quadrant 2 is the permanent upper left, tooth 1 is the central incisor, so 21.",
+     "lv": "m"
+    },
+    {
+     "q": "In the two-digit system, the primary lower right first molar is:",
+     "o": [
+      "74",
+      "64",
+      "44",
+      "84"
+     ],
+     "k": "D",
+     "explanation": "Quadrant 8 is the primary lower right and the first primary molar is tooth 4, so 84.",
+     "lv": "h"
+    },
+    {
+     "q": "The symbolic system is most often called the:",
+     "o": [
+      "Palmer notation system",
+      "Universal system",
+      "FDI system",
+      "Two-digit system"
+     ],
+     "k": "A",
+     "explanation": "The symbolic system is the Palmer notation system, using brackets and numbers per side.",
+     "lv": "e"
+    },
+    {
+     "q": "The crown of a tooth is the part that is:",
+     "o": [
+      "Inside the pulp",
+      "Covered by enamel",
+      "Inside the bone",
+      "Covered by cementum"
+     ],
+     "k": "B",
+     "explanation": "The crown is covered by enamel; the root is covered by cementum.",
+     "lv": "e"
+    },
+    {
+     "q": "Crown and root meet at the:",
+     "o": [
+      "Apical foramen",
+      "Incisal edge",
+      "Cervical line, the cementoenamel junction",
+      "Occlusal table"
+     ],
+     "k": "C",
+     "explanation": "The cementoenamel junction, also called the cervical line, is where crown and root join.",
+     "lv": "e"
+    },
+    {
+     "q": "The four tooth tissues are enamel, cementum, dentin and pulp. Which three are hard tissues?",
+     "o": [
+      "Enamel, dentin, pulp",
+      "Cementum, dentin, pulp",
+      "Enamel, cementum, pulp",
+      "Enamel, cementum, dentin"
+     ],
+     "k": "D",
+     "explanation": "Enamel, cementum and dentin are hard tissues; pulp is the soft tissue.",
+     "lv": "e"
+    },
+    {
+     "q": "The pulp tissue of a tooth furnishes:",
+     "o": [
+      "The blood and nerve supply",
+      "The periodontal attachment",
+      "The enamel matrix",
+      "The occlusal contact"
+     ],
+     "k": "A",
+     "explanation": "The pulp is the soft tissue that carries the blood and nerve supply of the tooth.",
+     "lv": "e"
+    },
+    {
+     "q": "The pulp chamber lies mainly in the:",
+     "o": [
+      "Periodontal ligament",
+      "Crown",
+      "Root",
+      "Cementum"
+     ],
+     "k": "B",
+     "explanation": "The pulp chamber is in the crown portion mainly; the pulp canal lies in the root.",
+     "lv": "e"
+    },
+    {
+     "q": "The pulp horns are:",
+     "o": [
+      "The openings of the root canals",
+      "The narrowing at the apex",
+      "Projections in the roof of the pulp chamber that correspond to the cusps or lobes",
+      "The blood vessels entering the pulp"
+     ],
+     "k": "C",
+     "explanation": "Pulp horns are prolongations in the roof of the pulp chamber that follow the cusps or lobes.",
+     "lv": "m"
+    },
+    {
+     "q": "The apical foramen is:",
+     "o": [
+      "The junction of crown and root",
+      "The groove between two lobes",
+      "The widest part of the pulp chamber",
+      "The opening through which the neurovascular bundle enters the pulp cavity"
+     ],
+     "k": "D",
+     "explanation": "The neurovascular bundle enters the pulp cavity through the apical foramen or foramina.",
+     "lv": "e"
+    },
+    {
+     "q": "A supplementary or lateral canal is a:",
+     "o": [
+      "Branch of the root canal that reaches the surface laterally",
+      "Canal of the deciduous tooth",
+      "Canal inside the crown",
+      "Main canal at the apex"
+     ],
+     "k": "A",
+     "explanation": "If the root canal breaks up, the branch leading to the surface is a supplementary or lateral canal.",
+     "lv": "m"
+    },
+    {
+     "q": "The surfaces of the incisors and canines that face the lips are called:",
+     "o": [
+      "Proximal",
+      "Labial",
+      "Lingual",
+      "Buccal"
+     ],
+     "k": "B",
+     "explanation": "Labial surfaces face the lips; buccal surfaces face the cheek in premolars and molars.",
+     "lv": "e"
+    },
+    {
+     "q": "Labial and buccal surfaces taken together are called:",
+     "o": [
+      "Occlusal surfaces",
+      "Proximal surfaces",
+      "Facial surfaces",
+      "Lingual surfaces"
+     ],
+     "k": "C",
+     "explanation": "His text calls them facial surfaces when referred to collectively.",
+     "lv": "e"
+    },
+    {
+     "q": "The surfaces that contact teeth in the opposite jaw during closure are, in premolars and molars, the:",
+     "o": [
+      "Lingual surfaces",
+      "Mesial surfaces",
+      "Incisal surfaces",
+      "Occlusal surfaces"
+     ],
+     "k": "D",
+     "explanation": "Occlusal in premolars and molars, incisal with respect to incisors and canines.",
+     "lv": "e"
+    },
+    {
+     "q": "Proximal surfaces are those:",
+     "o": [
+      "Facing adjoining teeth in the same arch",
+      "Facing the opposite arch",
+      "Facing the tongue",
+      "Facing the lips"
+     ],
+     "k": "A",
+     "explanation": "Proximal or proximate surfaces face adjoining teeth in the same dental arch.",
+     "lv": "e"
+    },
+    {
+     "q": "The median line of the face is drawn:",
+     "o": [
+      "Along the occlusal plane",
+      "Vertically through the center of the face, between the central incisors",
+      "From the nose to the chin at an angle",
+      "Horizontally through the pupils"
+     ],
+     "k": "B",
+     "explanation": "It passes vertically through the center of the face between the central incisors in both jaws.",
+     "lv": "e"
+    },
+    {
+     "q": "Surfaces that follow the curve of the arch toward the median line are:",
+     "o": [
+      "Lingual",
+      "Distal",
+      "Mesial",
+      "Buccal"
+     ],
+     "k": "C",
+     "explanation": "Mesial surfaces face the median line; distal surfaces are away from it.",
+     "lv": "e"
+    },
+    {
+     "q": "How many teeth have mesial surfaces that contact each other?",
+     "o": [
+      "Two",
+      "Eight",
+      "Six",
+      "Four"
+     ],
+     "k": "D",
+     "explanation": "Only the two central incisors, maxillary and mandibular, contact each other mesially.",
+     "lv": "e"
+    },
+    {
+     "q": "In the permanent dentition, the tooth with no distal contact is the:",
+     "o": [
+      "Third molar",
+      "Canine",
+      "Second molar",
+      "Central incisor"
+     ],
+     "k": "A",
+     "explanation": "Third molars have no tooth distal to them, so their distal surfaces have no contact.",
+     "lv": "m"
+    },
+    {
+     "q": "The area of a tooth surface that touches its neighbor is called the:",
+     "o": [
+      "Fossa",
+      "Contact area",
+      "Cervical line",
+      "Line angle"
+     ],
+     "k": "B",
+     "explanation": "The contact area is the part of the mesial or distal surface touching the adjacent tooth.",
+     "lv": "m"
+    },
+    {
+     "q": "Anterior teeth as a group are:",
+     "o": [
+      "Incisors only",
+      "Premolars and molars",
+      "Incisors and canines",
+      "Canines and premolars"
+     ],
+     "k": "C",
+     "explanation": "Central and lateral incisors and canines are anterior; premolars and molars are posterior.",
+     "lv": "e"
+    },
+    {
+     "q": "The crown and root are divided, for description, into:",
+     "o": [
+      "Two halves",
+      "Fifths",
+      "Quarters",
+      "Thirds"
+     ],
+     "k": "D",
+     "explanation": "Crown and root are each divided into three thirds, cervical, middle and incisal or apical.",
+     "lv": "e"
+    },
+    {
+     "q": "The root third nearest the apex is the:",
+     "o": [
+      "Apical third",
+      "Incisal third",
+      "Cervical third",
+      "Middle third"
+     ],
+     "k": "A",
+     "explanation": "The root has a cervical, a middle and an apical third.",
+     "lv": "e"
+    },
+    {
+     "q": "A line angle is formed by the junction of:",
+     "o": [
+      "A surface and a ridge",
+      "Two surfaces",
+      "Three surfaces",
+      "Two cusps"
+     ],
+     "k": "B",
+     "explanation": "A line angle is the junction of two surfaces; a point angle is the junction of three.",
+     "lv": "e"
+    },
+    {
+     "q": "A point angle is formed by the junction of:",
+     "o": [
+      "Two ridges",
+      "Four surfaces",
+      "Three surfaces",
+      "Two surfaces"
+     ],
+     "k": "C",
+     "explanation": "His text: a point angle is formed by the junction of three surfaces.",
+     "lv": "e"
+    },
+    {
+     "q": "The name of a line angle comes from:",
+     "o": [
+      "The number of surfaces it joins",
+      "Its position on the root",
+      "The tooth it belongs to",
+      "The combination of the names of the surfaces forming it"
+     ],
+     "k": "D",
+     "explanation": "The angle takes its name from the surfaces that form it, mesiolabial for example.",
+     "lv": "e"
+    },
+    {
+     "q": "The incisal ridge differs from the incisal edge because the edge implies:",
+     "o": [
+      "An angle formed by two surfaces",
+      "A rounded surface",
+      "A groove",
+      "A cusp"
+     ],
+     "k": "A",
+     "explanation": "His text: the term edge implies an angle formed by the junction of two surfaces.",
+     "lv": "m"
+    },
+    {
+     "q": "Mamelons are:",
+     "o": [
+      "The cingulum of a canine",
+      "The three small projections on the incisal edge of a newly erupted incisor",
+      "The pulp horns",
+      "Grooves on the root"
+     ],
+     "k": "B",
+     "explanation": "They are the three points where the three labial lobes meet on a newly erupted incisor.",
+     "lv": "m"
+    },
+    {
+     "q": "The cingulum is:",
+     "o": [
+      "The root depression",
+      "The incisal edge",
+      "A rounded elevation on the cervical third of the lingual surface of an anterior tooth",
+      "A groove on the labial surface"
+     ],
+     "k": "C",
+     "explanation": "The cingulum is the rounded elevation on the lingual cervical third of anterior teeth.",
+     "lv": "e"
+    },
+    {
+     "q": "A lobe in tooth development is:",
+     "o": [
+      "A root branch",
+      "A pulp horn",
+      "A groove between cusps",
+      "A developmental segment that forms part of the crown"
+     ],
+     "k": "D",
+     "explanation": "Teeth are built from lobes; the crown forms by their growth and union.",
+     "lv": "e"
+    },
+    {
+     "q": "The maxillary central incisor is built from how many lobes?",
+     "o": [
+      "Four",
+      "Two",
+      "Three",
+      "Five"
+     ],
+     "k": "A",
+     "explanation": "Three labial lobes and one lingual lobe, which becomes the cingulum.",
+     "lv": "m"
+    },
+    {
+     "q": "The developmental depression on the root of an anterior tooth is:",
+     "o": [
+      "The apical foramen",
+      "A shallow longitudinal concavity on the root surface",
+      "The cervical line",
+      "A pulp horn"
+     ],
+     "k": "B",
+     "explanation": "A developmental depression is a shallow concavity on the root surface, common on proximal root surfaces.",
+     "lv": "m"
+    },
+    {
+     "q": "Which pulp structure corresponds to the cusps of the crown?",
+     "o": [
+      "The pulp chamber floor",
+      "The lateral canal",
+      "The pulp horns",
+      "The apical foramen"
+     ],
+     "k": "C",
+     "explanation": "Pulp horns are the projections in the chamber roof that correspond to the cusps or lobes.",
+     "lv": "e"
+    },
+    {
+     "q": "In a young individual the pulp chamber is roughly:",
+     "o": [
+      "Round",
+      "Absent",
+      "Crescent shaped",
+      "Triangular in outline with the base labially"
+     ],
+     "k": "D",
+     "explanation": "In young teeth the chamber is roughly triangular with its base at the labial aspect; secondary dentin rounds it.",
+     "lv": "m"
+    },
+    {
+     "q": "Secondary dentin does what to the pulp cavity with age?",
+     "o": [
+      "Narrows it",
+      "Nothing",
+      "Removes it",
+      "Widens it"
+     ],
+     "k": "A",
+     "explanation": "As secondary or reactive dentin increases, the pulp chamber becomes smaller and rounder.",
+     "lv": "e"
+    },
+    {
+     "q": "The apical constriction is:",
+     "o": [
+      "The cervical narrowing",
+      "The narrowest point of the canal near the apex",
+      "The opening of a lateral canal",
+      "The widest point of the chamber"
+     ],
+     "k": "B",
+     "explanation": "The canal tapers to the apical constriction just short of the foramen.",
+     "lv": "m"
+    },
+    {
+     "q": "Knowing the size and location of the pulp cavity matters clinically because:",
+     "o": [
+      "It changes the occlusion",
+      "It sets the eruption time",
+      "Canal preparation may perforate the root or miss a canal",
+      "It decides the number of cusps"
+     ],
+     "k": "C",
+     "explanation": "Failure to find all canals or perforating the root can lose the tooth.",
+     "lv": "m"
+    },
+    {
+     "q": "Which of these is a boundary between crown and root?",
+     "o": [
+      "The contact area",
+      "The cervical line",
+      "The incisal edge",
+      "The cusp tip"
+     ],
+     "k": "B",
+     "explanation": "The cervical line, or CEJ, separates crown from root.",
+     "lv": "e"
+    },
+    {
+     "q": "A mesiolabial line angle is formed by the junction of:",
+     "o": [
+      "Two ridges",
+      "Three surfaces",
+      "The mesial and labial surfaces",
+      "The labial surface and the incisal edge"
+     ],
+     "k": "C",
+     "explanation": "Two surfaces meeting make a line angle; their names give it its name.",
+     "lv": "e"
+    },
+    {
+     "q": "A mesiolabioincisal point angle is formed by the junction of:",
+     "o": [
+      "Two surfaces",
+      "A cusp and a ridge",
+      "Two ridges",
+      "Three surfaces"
+     ],
+     "k": "D",
+     "explanation": "A point angle is where three surfaces meet.",
+     "lv": "e"
+    },
+    {
+     "q": "The cervical third of the crown is the third:",
+     "o": [
+      "Nearest the cervical line",
+      "In the middle",
+      "Nearest the incisal edge",
+      "Of the root"
+     ],
+     "k": "A",
+     "explanation": "Thirds are named from their position; the cervical third lies nearest the cervix.",
+     "lv": "e"
+    },
+    {
+     "q": "The incisal third of the root would be:",
+     "o": [
+      "The middle third",
+      "A term that does not exist, since the root has cervical, middle and apical thirds",
+      "The third nearest the apex",
+      "The third nearest the crown"
+     ],
+     "k": "B",
+     "explanation": "The root's thirds are cervical, middle and apical.",
+     "lv": "m"
+    },
+    {
+     "q": "Which is a ridge on the lingual surface of an anterior tooth?",
+     "o": [
+      "The buccal ridge",
+      "The apical ridge",
+      "The marginal ridge",
+      "The occlusal ridge"
+     ],
+     "k": "C",
+     "explanation": "Marginal ridges border the lingual fossa of anterior teeth.",
+     "lv": "e"
+    },
+    {
+     "q": "A fossa on a tooth surface is:",
+     "o": [
+      "A groove",
+      "A raised ridge",
+      "A cusp",
+      "A depression or concavity"
+     ],
+     "k": "D",
+     "explanation": "A fossa is a shallow depression on the surface.",
+     "lv": "e"
+    },
+    {
+     "q": "Developmental grooves on a tooth mark:",
+     "o": [
+      "Where lobes fused during formation",
+      "The cervical line",
+      "The contact areas",
+      "The pulp horns"
+     ],
+     "k": "A",
+     "explanation": "Grooves and developmental lines mark the union of lobes.",
+     "lv": "e"
+    },
+    {
+     "q": "Which structure would you find in the pulp chamber roof of an incisor?",
+     "o": [
+      "A pulp horn",
+      "A lateral canal",
+      "An apical foramen",
+      "A cingulum"
+     ],
+     "k": "A",
+     "explanation": "The horns project into the chamber roof under the lobes.",
+     "lv": "e"
+    },
+    {
+     "q": "The term labial is used for the surfaces facing the lips in:",
+     "o": [
+      "All posterior teeth",
+      "Incisors and canines",
+      "Molars only",
+      "Premolars only"
+     ],
+     "k": "B",
+     "explanation": "Labial applies to incisors and canines; buccal to premolars and molars.",
+     "lv": "e"
+    },
+    {
+     "q": "The term buccal refers to surfaces facing:",
+     "o": [
+      "The lips",
+      "The tongue",
+      "The cheek",
+      "The palate"
+     ],
+     "k": "C",
+     "explanation": "Buccal surfaces face the cheek.",
+     "lv": "e"
+    },
+    {
+     "q": "Lingual surfaces face:",
+     "o": [
+      "The opposite arch",
+      "The cheek",
+      "The lips",
+      "The tongue"
+     ],
+     "k": "D",
+     "explanation": "Lingual surfaces face the tongue; palatal is used for the maxillary lingual surfaces.",
+     "lv": "e"
+    },
+    {
+     "q": "In a young tooth the pulp chamber is largest because:",
+     "o": [
+      "The apex is open",
+      "Little secondary dentin has formed",
+      "The root is shorter",
+      "The enamel is thinner"
+     ],
+     "k": "B",
+     "explanation": "With age secondary dentin reduces the chamber.",
+     "lv": "e"
+    },
+    {
+     "q": "The main function of the pulp is:",
+     "o": [
+      "To form enamel",
+      "To attach the tooth to bone",
+      "To supply the tooth with blood and nerve",
+      "To cut food"
+     ],
+     "k": "C",
+     "explanation": "The pulp carries the blood and nerve supply.",
+     "lv": "e"
+    },
+    {
+     "q": "Endodontic treatment requires knowing the pulp cavity because:",
+     "o": [
+      "The crown shape decides the access only",
+      "The pulp has no bearing on treatment",
+      "It changes the occlusion",
+      "Canals must be found and the root not perforated"
+     ],
+     "k": "D",
+     "explanation": "Missing a canal or perforating the root can lose the tooth.",
+     "lv": "m"
+    },
+    {
+     "q": "Which is the correct order from outer to inner on the root surface?",
+     "o": [
+      "Cementum, dentin, pulp",
+      "Pulp, dentin, cementum",
+      "Enamel, dentin, pulp",
+      "Dentin, cementum, pulp"
+     ],
+     "k": "A",
+     "explanation": "The root is covered by cementum, then dentin, then the pulp cavity.",
+     "lv": "e"
+    },
+    {
+     "q": "The cervical line on the mesial surface of an anterior tooth curves:",
+     "o": [
+      "Straight across",
+      "Toward the incisal edge",
+      "Laterally",
+      "Toward the apex"
+     ],
+     "k": "B",
+     "explanation": "The cervical line curves incisally on proximal surfaces, more on the mesial.",
+     "lv": "e"
+    },
+    {
+     "q": "Which statement about contacts is correct?",
+     "o": [
+      "Anterior teeth have no contacts",
+      "Posterior teeth contact on the lingual",
+      "Anterior teeth contact in the incisal third, posterior teeth in the occlusal third",
+      "All teeth contact at the cervix"
+     ],
+     "k": "C",
+     "explanation": "Anterior contacts sit near the incisal third; posterior contacts near the occlusal third.",
+     "lv": "e"
+    },
+    {
+     "q": "A tooth whose mesial surface faces the median line and whose distal faces away is true of:",
+     "o": [
+      "Maxillary teeth only",
+      "Mandibular teeth only",
+      "Anterior teeth only",
+      "All teeth in both arches"
+     ],
+     "k": "D",
+     "explanation": "Mesial toward the median line, distal away, in both arches.",
+     "lv": "m"
+    },
+    {
+     "q": "The occlusal surface belongs to:",
+     "o": [
+      "Premolars and molars",
+      "Incisors and canines",
+      "All teeth",
+      "Deciduous incisors"
+     ],
+     "k": "A",
+     "explanation": "Occlusal surfaces are on posterior teeth; anterior teeth have incisal surfaces.",
+     "lv": "e"
+    },
+    {
+     "q": "The developmental depression on an anterior root is important because it:",
+     "o": [
+      "Marks the CEJ",
+      "Indicates caries",
+      "Can be mistaken for a canal or a fracture line",
+      "Shows the pulp horn"
+     ],
+     "k": "C",
+     "explanation": "The depression is a shallow concavity that can mimic pathology.",
+     "lv": "e"
+    },
+    {
+     "q": "Which of these is NOT part of the pulp cavity?",
+     "o": [
+      "The apical foramen",
+      "The root canal",
+      "The pulp chamber",
+      "The cingulum"
+     ],
+     "k": "D",
+     "explanation": "The cingulum is a crown structure; the others are parts of the pulp cavity.",
+     "lv": "e"
+    },
+    {
+     "q": "The pulp canal is the portion of the pulp cavity that lies:",
+     "o": [
+      "In the root",
+      "In the enamel",
+      "In the cementum",
+      "In the crown"
+     ],
+     "k": "A",
+     "explanation": "The chamber is coronal, the canal is radicular.",
+     "lv": "m"
+    },
+    {
+     "q": "A clinician who sees a very large pulp chamber in an adult tooth should think of:",
+     "o": [
+      "Incomplete secondary dentin formation or a young tooth",
+      "A missing canal",
+      "Advanced age",
+      "A fracture"
+     ],
+     "k": "A",
+     "explanation": "A large chamber suggests little secondary dentin.",
+     "lv": "m"
+    },
+    {
+     "q": "Which is the correct pairing of tooth and its number in the universal system for the permanent maxillary right central incisor?",
+     "o": [
+      "7",
+      "8",
+      "9",
+      "24"
+     ],
+     "k": "B",
+     "explanation": "Maxillary right central incisor is 8; the left is 9.",
+     "lv": "e"
+    },
+    {
+     "q": "In the two-digit system, 46 refers to:",
+     "o": [
+      "The permanent lower left first molar",
+      "The permanent upper right first molar",
+      "The permanent lower right first molar",
+      "The primary lower right first molar"
+     ],
+     "k": "C",
+     "explanation": "Quadrant 4 is permanent lower right, tooth 6 the first molar.",
+     "lv": "m"
+    },
+    {
+     "q": "Which statement about the deciduous dentition is correct?",
+     "o": [
+      "It has 32 teeth",
+      "It has premolars",
+      "It has 24 teeth",
+      "It has 20 teeth and no premolars"
+     ],
+     "k": "D",
+     "explanation": "Two incisors, one canine and two molars per side, with no premolars.",
+     "lv": "m"
+    },
+    {
+     "q": "The mixed dentition contains:",
+     "o": [
+      "Both deciduous and permanent teeth",
+      "Only permanent teeth",
+      "Only deciduous teeth",
+      "No teeth"
+     ],
+     "k": "A",
+     "explanation": "The mixed period is the mixture of deciduous and succedaneous teeth.",
+     "lv": "m"
+    },
+    {
+     "q": "Succedaneous teeth are:",
+     "o": [
+      "All molars",
+      "The permanent teeth that replace deciduous teeth",
+      "The deciduous teeth",
+      "The third molars"
+     ],
+     "k": "B",
+     "explanation": "Permanent teeth replacing deciduous ones are succedaneous.",
+     "lv": "e"
+    },
+    {
+     "q": "The permanent molars are not succedaneous because:",
+     "o": [
+      "They replace the deciduous molars",
+      "They have no roots",
+      "They erupt behind the deciduous teeth without replacing any",
+      "They erupt first"
+     ],
+     "k": "C",
+     "explanation": "Molars erupt distal to the deciduous arch rather than replacing a predecessor.",
+     "lv": "m"
+    },
+    {
+     "q": "Which is the first permanent tooth to erupt?",
+     "o": [
+      "The central incisor",
+      "The canine",
+      "The second molar",
+      "The first molar"
+     ],
+     "k": "D",
+     "explanation": "The transition begins with the emergence of the first permanent molars.",
+     "lv": "e"
+    },
+    {
+     "q": "The transition from primary to permanent dentition begins with:",
+     "o": [
+      "Emergence of the first permanent molars",
+      "Shedding of the incisors",
+      "Eruption of the canines",
+      "Closure of the apical foramina"
+     ],
+     "k": "A",
+     "explanation": "His text lists the first permanent molars first, then shedding of incisors, then the permanent incisors.",
+     "lv": "e"
+    },
+    {
+     "q": "A child whose teeth came late but who walked and talked early:",
+     "o": [
+      "Has a syndrome",
+      "Is not a patient",
+      "Needs immediate treatment",
+      "Should be radiographed at once"
+     ],
+     "k": "B",
+     "explanation": "His note says that such a child is not a patient.",
+     "lv": "h"
+    },
+    {
+     "q": "The root of a tooth is complete:",
+     "o": [
+      "At eruption",
+      "One year after eruption",
+      "About three years after eruption",
+      "Ten years after eruption"
+     ],
+     "k": "C",
+     "explanation": "His note: part of the root forms at eruption; the root is complete three years after.",
+     "lv": "m"
+    },
+    {
+     "q": "The mixed dentition period is difficult for the child because of:",
+     "o": [
+      "Only the third molars",
+      "Nothing in particular",
+      "Only caries",
+      "Habits, missing teeth, crowding and malposed teeth"
+     ],
+     "k": "D",
+     "explanation": "His text lists habits, missing teeth, colour differences, crowding and malposition.",
+     "lv": "m"
+    },
+    {
+     "q": "The permanent dentition period lasts:",
+     "o": [
+      "12 or more years after completion",
+      "Only until 15 years",
+      "5 years",
+      "Until the third molars erupt"
+     ],
+     "k": "A",
+     "explanation": "His text: the duration of the permanent dentition period is 12+ years.",
+     "lv": "m"
+    }
+   ]
+  },
+  {
+   "id": "p2",
+   "name": "The permanent maxillary incisors",
+   "desc": "DDA101",
+   "items": [
+    {
+     "q": "Which tooth is widest mesiodistally of all the teeth?",
+     "o": [
+      "Mandibular central incisor",
+      "Maxillary lateral incisor",
+      "Maxillary canine",
+      "Maxillary central incisor"
+     ],
+     "k": "D",
+     "explanation": "His text: the maxillary central incisor is the widest mesiodistally of any of the teeth.",
+     "lv": "e"
+    },
+    {
+     "q": "The crown length of the maxillary central incisor in his table is:",
+     "o": [
+      "10.5 mm",
+      "12.5 mm",
+      "13 mm",
+      "9 mm"
+     ],
+     "k": "A",
+     "explanation": "Crown length 10.5 mm, root length 13 mm in his carving table.",
+     "lv": "m"
+    },
+    {
+     "q": "The mesiodistal width of the maxillary central incisor at the contact area is:",
+     "o": [
+      "7 mm",
+      "8.5 mm",
+      "9.5 mm",
+      "6 mm"
+     ],
+     "k": "B",
+     "explanation": "His table: M-D at cervical line 7 mm, M-D at contact area 8.5 mm.",
+     "lv": "m"
+    },
+    {
+     "q": "The labiolingual measurement of the maxillary central crown at the cervical line is:",
+     "o": [
+      "5 mm",
+      "8 mm",
+      "6 mm",
+      "7 mm"
+     ],
+     "k": "C",
+     "explanation": "L-P at cervical line 6 mm; at the crest of curvature 7 mm.",
+     "lv": "m"
+    },
+    {
+     "q": "The curvature of the cervical line on the mesial surface of the maxillary central incisor is:",
+     "o": [
+      "1 mm",
+      "5 mm",
+      "2.5 mm",
+      "3.5 mm"
+     ],
+     "k": "D",
+     "explanation": "Curvature of CL is 3.5 mm mesially and 2.5 mm distally; it is greater mesially.",
+     "lv": "m"
+    },
+    {
+     "q": "The curvature of the cervical line is greater on which surface of the maxillary central incisor?",
+     "o": [
+      "Mesial",
+      "Lingual",
+      "Distal",
+      "Labial"
+     ],
+     "k": "A",
+     "explanation": "3.5 mm mesially against 2.5 mm distally, so greater mesially.",
+     "lv": "m"
+    },
+    {
+     "q": "The mesial outline of the maxillary central incisor crown, from the labial aspect, is:",
+     "o": [
+      "Angular at the cervix",
+      "Straight to slightly convex",
+      "Strongly concave",
+      "S-shaped"
+     ],
+     "k": "B",
+     "explanation": "The mesial outline is straighter than the distal, which is more convex.",
+     "lv": "m"
+    },
+    {
+     "q": "The mesioincisal angle of the maxillary central incisor is:",
+     "o": [
+      "Equal to the distoincisal",
+      "Absent",
+      "Sharper than the distoincisal",
+      "More rounded than the distoincisal"
+     ],
+     "k": "C",
+     "explanation": "The mesioincisal angle is sharp, close to a right angle; the distoincisal is more rounded.",
+     "lv": "m"
+    },
+    {
+     "q": "The crown of the maxillary central incisor, from the labial aspect, is shaped like a:",
+     "o": [
+      "Parallelogram",
+      "Rectangle",
+      "Triangle with the apex at the cervix",
+      "Trapezoid, narrower at the cervix"
+     ],
+     "k": "D",
+     "explanation": "Widest at the incisal edge and narrowing toward the cervix, a trapezoid.",
+     "lv": "e"
+    },
+    {
+     "q": "The root of the maxillary central incisor, viewed labially, is:",
+     "o": [
+      "Conical with a blunt apex, tapering evenly",
+      "Bulbous at the apex",
+      "Curved 90 degrees",
+      "Bifurcated"
+     ],
+     "k": "A",
+     "explanation": "It is conical, with a blunt apex, and tapers evenly from the cervical line.",
+     "lv": "e"
+    },
+    {
+     "q": "The lingual surface of the maxillary central incisor shows:",
+     "o": [
+      "Two cusps",
+      "A concavity bordered by mesial and distal marginal ridges and the cingulum",
+      "A single deep groove",
+      "A smooth convex surface"
+     ],
+     "k": "B",
+     "explanation": "Marginal ridges border the lingual fossa, with the cingulum cervical to it.",
+     "lv": "m"
+    },
+    {
+     "q": "On a newly erupted maxillary central incisor, the incisal portion of the lingual surface shows:",
+     "o": [
+      "A flat plane",
+      "A second cingulum",
+      "The lingual portion of the incisal ridge",
+      "A root groove"
+     ],
+     "k": "C",
+     "explanation": "The lingual surface meets the incisal ridge; the ridge merges with the marginal ridges after wear.",
+     "lv": "m"
+    },
+    {
+     "q": "The pulp chamber of the maxillary central incisor, in labiolingual section, is shaped like a:",
+     "o": [
+      "Rectangle",
+      "Circle",
+      "Crescent",
+      "Triangle with the base toward the incisal and the apex toward the cervical"
+     ],
+     "k": "D",
+     "explanation": "The chamber follows the crown outline: triangular, base incisal, narrowing to the canal.",
+     "lv": "m"
+    },
+    {
+     "q": "The pulp cavity of the maxillary central incisor is widest at:",
+     "o": [
+      "About the cervical level",
+      "The midroot",
+      "The apex",
+      "The incisal edge"
+     ],
+     "k": "A",
+     "explanation": "His text: the pulp cavity is widest at about the cervical level.",
+     "lv": "m"
+    },
+    {
+     "q": "The pulp horns of the maxillary central incisor correspond to:",
+     "o": [
+      "The cingulum",
+      "The mamelons",
+      "The root apex",
+      "The marginal ridges"
+     ],
+     "k": "B",
+     "explanation": "Prominent mamelons mean prominent pulp horns beneath them.",
+     "lv": "m"
+    },
+    {
+     "q": "In cross section at the cervical level, the root of the maxillary central incisor is:",
+     "o": [
+      "Round",
+      "Figure of eight",
+      "Triangular to oval, wider labiolingually",
+      "Square"
+     ],
+     "k": "C",
+     "explanation": "The cervical cross section is roughly triangular with rounded corners, wider labiolingually.",
+     "lv": "m"
+    },
+    {
+     "q": "The apical foramen of the maxillary central incisor usually lies:",
+     "o": [
+      "Exactly at the tip of the root",
+      "On the mesial surface",
+      "Two millimetres short of the apex",
+      "Slightly to the labial or lingual of the apex"
+     ],
+     "k": "D",
+     "explanation": "It is usually slightly off centre, deviating labially or lingually.",
+     "lv": "m"
+    },
+    {
+     "q": "The maxillary lateral incisor differs from the central mainly in that it is:",
+     "o": [
+      "Smaller in all dimensions except root length",
+      "Larger in every dimension",
+      "Wider mesiodistally",
+      "Shorter in root"
+     ],
+     "k": "A",
+     "explanation": "His text: smaller in all dimensions except root length.",
+     "lv": "m"
+    },
+    {
+     "q": "The crown length of the maxillary lateral incisor in his table is:",
+     "o": [
+      "10.5 mm",
+      "9 mm",
+      "8 mm",
+      "11 mm"
+     ],
+     "k": "B",
+     "explanation": "Crown 9 mm, root 13 mm for the maxillary lateral.",
+     "lv": "m"
+    },
+    {
+     "q": "The mesiodistal width of the maxillary lateral incisor at the contact area is:",
+     "o": [
+      "7 mm",
+      "8.5 mm",
+      "6.5 mm",
+      "5 mm"
+     ],
+     "k": "C",
+     "explanation": "His table: 5 mm at the cervical line, 6.5 mm at the contact area.",
+     "lv": "m"
+    },
+    {
+     "q": "Which tooth varies in form more than any other except the third molar?",
+     "o": [
+      "Maxillary canine",
+      "Mandibular canine",
+      "Maxillary central incisor",
+      "Maxillary lateral incisor"
+     ],
+     "k": "D",
+     "explanation": "His text says exactly that about the maxillary lateral incisor.",
+     "lv": "m"
+    },
+    {
+     "q": "A maxillary lateral incisor with a narrow, pointed, nondescript form is called:",
+     "o": [
+      "Pig shaped",
+      "Peg shaped",
+      "Conical",
+      "Tuberculate"
+     ],
+     "k": "A",
+     "explanation": "The lecture calls this the pig-shaped maxillary lateral incisor.",
+     "lv": "h"
+    },
+    {
+     "q": "The root of the maxillary lateral incisor, compared with the central, is:",
+     "o": [
+      "Shorter and thicker",
+      "Longer in proportion to the crown, with a distal curve at the apex",
+      "Straight and blunt",
+      "Bifurcated"
+     ],
+     "k": "B",
+     "explanation": "It often curves distally in the apical region and is long relative to its crown.",
+     "lv": "e"
+    },
+    {
+     "q": "The lingual surface of the maxillary lateral incisor is:",
+     "o": [
+      "Smoother than the central",
+      "Convex throughout",
+      "More irregular, with prominent marginal ridges and cingulum",
+      "Flat"
+     ],
+     "k": "C",
+     "explanation": "Its lingual anatomy is more marked than the central's, with deeper fossa and ridges.",
+     "lv": "e"
+    },
+    {
+     "q": "The mesial contact of the maxillary lateral incisor with the central incisor lies:",
+     "o": [
+      "At the apex of the root",
+      "At the cervical third",
+      "At the cingulum",
+      "At the junction of the incisal and middle thirds"
+     ],
+     "k": "D",
+     "explanation": "The mesial contact sits near the incisal third; the distal contact is lower, more cervical.",
+     "lv": "m"
+    },
+    {
+     "q": "The distal contact area of the maxillary lateral incisor is located:",
+     "o": [
+      "More cervically than the mesial contact",
+      "More incisally than the mesial contact",
+      "At the same level as the mesial",
+      "On the lingual surface"
+     ],
+     "k": "A",
+     "explanation": "The distal contact is placed more cervically because of the crown's shape.",
+     "lv": "m"
+    },
+    {
+     "q": "The pulp cavity of the maxillary lateral incisor follows:",
+     "o": [
+      "A straight line to the apex",
+      "The outline of the crown and root",
+      "The cingulum only",
+      "The marginal ridges"
+     ],
+     "k": "B",
+     "explanation": "It follows the external outline, with prominent pulp horns.",
+     "lv": "e"
+    },
+    {
+     "q": "The pulp chamber of the maxillary lateral incisor may become very wide:",
+     "o": [
+      "At the midroot",
+      "At the apex",
+      "At the cervical level",
+      "At the incisal edge"
+     ],
+     "k": "C",
+     "explanation": "Narrow incisally, the chamber widens at the cervical level of the tooth.",
+     "lv": "m"
+    },
+    {
+     "q": "The apical foramen of the maxillary lateral incisor often appears:",
+     "o": [
+      "Two millimetres from the apex",
+      "Inside the pulp chamber",
+      "On the mesial surface only",
+      "At the tip of the root in the labiolingual view, or deviating"
+     ],
+     "k": "D",
+     "explanation": "Many foramina appear at the tip in the labiolingual view, some deviate.",
+     "lv": "m"
+    },
+    {
+     "q": "Which incisor has the greatest labiolingual thickness relative to its mesiodistal width?",
+     "o": [
+      "Mandibular central",
+      "Maxillary lateral",
+      "Mandibular lateral",
+      "Maxillary central"
+     ],
+     "k": "A",
+     "explanation": "His text: the mandibular central is the smallest tooth but its labiolingual dimension is very large.",
+     "lv": "h"
+    },
+    {
+     "q": "The incisal edge of a newly erupted maxillary central incisor shows:",
+     "o": [
+      "A single point",
+      "Three mamelons",
+      "Two cusps",
+      "A flat table"
+     ],
+     "k": "B",
+     "explanation": "Three labial lobes meeting leave three mamelons on the incisal edge.",
+     "lv": "m"
+    },
+    {
+     "q": "The labial surface of the maxillary central incisor is divided into three parts by:",
+     "o": [
+      "The cervical line",
+      "The cingulum",
+      "Developmental lines between the lobes",
+      "The marginal ridges"
+     ],
+     "k": "C",
+     "explanation": "Developmental lines mark where the three labial lobes fused.",
+     "lv": "e"
+    },
+    {
+     "q": "Which of these is on the lingual surface of an anterior tooth?",
+     "o": [
+      "Mamelon",
+      "Occlusal table",
+      "Buccal groove",
+      "Cingulum"
+     ],
+     "k": "D",
+     "explanation": "The cingulum sits on the lingual cervical third of incisors and canines.",
+     "lv": "e"
+    },
+    {
+     "q": "The root of the maxillary central incisor is approximately how much longer than its crown, in his table?",
+     "o": [
+      "About 2.5 mm longer",
+      "About 5 mm longer",
+      "Twice as long",
+      "Equal"
+     ],
+     "k": "A",
+     "explanation": "Crown 10.5 mm, root 13 mm, so about 2.5 mm longer.",
+     "lv": "h"
+    },
+    {
+     "q": "The mesial surface of the maxillary central incisor is:",
+     "o": [
+      "Concave",
+      "Broader and flatter than the distal",
+      "Identical to the distal",
+      "Narrower and more convex than the distal"
+     ],
+     "k": "B",
+     "explanation": "The mesial surface is broader and flatter; the distal is narrower and more convex.",
+     "lv": "m"
+    },
+    {
+     "q": "The contact between the maxillary central incisors is described as:",
+     "o": [
+      "Absent",
+      "A point contact at the cervix",
+      "A broad flat contact near the incisal third",
+      "On the lingual surface"
+     ],
+     "k": "C",
+     "explanation": "The two centrals meet mesially in a broad contact near the incisal third.",
+     "lv": "e"
+    },
+    {
+     "q": "The crown of the maxillary central incisor is thickest:",
+     "o": [
+      "At the cingulum only",
+      "At the contact area",
+      "At the incisal edge",
+      "At the cervical third"
+     ],
+     "k": "D",
+     "explanation": "The crown thickens cervically; the labiolingual dimension is greatest near the cervical line.",
+     "lv": "m"
+    },
+    {
+     "q": "The incisal edge of the maxillary central incisor is located:",
+     "o": [
+      "Centered over the root",
+      "At the cervical line",
+      "Labial to the center of the root",
+      "Lingual to the root axis"
+     ],
+     "k": "A",
+     "explanation": "The incisal edge sits roughly over the long axis of the root, with the crown's bulk labial.",
+     "lv": "m"
+    },
+    {
+     "q": "Which surface of the maxillary central incisor crown is most convex?",
+     "o": [
+      "Lingual",
+      "Labial",
+      "Mesial",
+      "Distal"
+     ],
+     "k": "B",
+     "explanation": "The labial surface is uniformly convex; the lingual is concave between its ridges.",
+     "lv": "e"
+    },
+    {
+     "q": "A prominent cingulum with a deep lingual fossa is characteristic of:",
+     "o": [
+      "Third molar",
+      "Maxillary central incisor",
+      "Maxillary lateral incisor",
+      "Mandibular central incisor"
+     ],
+     "k": "C",
+     "explanation": "The lateral incisor's lingual anatomy is more marked than the central's.",
+     "lv": "e"
+    },
+    {
+     "q": "The pulp cavity of an anterior tooth is widest:",
+     "o": [
+      "At the apex",
+      "Mesiodistally",
+      "Equally in both",
+      "Labiolingually"
+     ],
+     "k": "D",
+     "explanation": "The chamber is wider labiolingually, following the crown's thickness.",
+     "lv": "m"
+    },
+    {
+     "q": "The number of root canals in the maxillary central incisor is usually:",
+     "o": [
+      "One",
+      "Four",
+      "Two",
+      "Three"
+     ],
+     "k": "A",
+     "explanation": "One canal, tapering gently from the chamber to the apical constriction.",
+     "lv": "e"
+    },
+    {
+     "q": "The incisal third of the crown in a young incisor is:",
+     "o": [
+      "Concave",
+      "Rounded, merging with the mesioincisal and distoincisal angles",
+      "Flat and straight",
+      "Angular"
+     ],
+     "k": "B",
+     "explanation": "Before wear the incisal portion is rounded into the labial and lingual surfaces.",
+     "lv": "e"
+    },
+    {
+     "q": "Which statement about the maxillary central incisor root is correct?",
+     "o": [
+      "It curves sharply mesially",
+      "It is bifurcated in most cases",
+      "It is flattened mesiodistally and has longitudinal grooves",
+      "It is round and smooth"
+     ],
+     "k": "C",
+     "explanation": "The root is flattened mesiodistally with shallow developmental depressions.",
+     "lv": "m"
+    },
+    {
+     "q": "The mesial marginal ridge of the maxillary central incisor is:",
+     "o": [
+      "On the labial surface",
+      "Absent",
+      "Shorter than the distal",
+      "Longer and more prominent than the distal"
+     ],
+     "k": "D",
+     "explanation": "The mesial marginal ridge is the longer, more prominent of the two.",
+     "lv": "m"
+    },
+    {
+     "q": "Which best describes the cervical line of the maxillary central incisor from the labial aspect?",
+     "o": [
+      "Curved, convex toward the root",
+      "Straight across",
+      "Slanted 45 degrees",
+      "Concave toward the root"
+     ],
+     "k": "A",
+     "explanation": "The cervical line curves incisally on the mesial and distal, convex toward the root.",
+     "lv": "m"
+    },
+    {
+     "q": "A second canal in a maxillary central incisor is:",
+     "o": [
+      "Present in half of cases",
+      "Rare",
+      "Always present",
+      "Common"
+     ],
+     "k": "B",
+     "explanation": "The usual anatomy is one canal; extra canals are rare.",
+     "lv": "e"
+    },
+    {
+     "q": "The lingual fossa of the maxillary lateral incisor is:",
+     "o": [
+      "Covered by enamel only",
+      "On the labial surface",
+      "Deeper than that of the central, sometimes with a groove",
+      "Shallow or absent"
+     ],
+     "k": "C",
+     "explanation": "Its lingual fossa is deeper, and a lingual pit or groove may be present.",
+     "lv": "e"
+    },
+    {
+     "q": "The labial surface of the maxillary lateral incisor differs from the central in being:",
+     "o": [
+      "Identical",
+      "Flatter with sharper angles",
+      "Wider",
+      "More convex, with less distinct developmental lines"
+     ],
+     "k": "D",
+     "explanation": "It is more convex and the developmental markings are less distinct.",
+     "lv": "e"
+    },
+    {
+     "q": "The crown of the maxillary lateral incisor, compared with the central, is:",
+     "o": [
+      "Narrower and more rounded incisally",
+      "Wider incisally",
+      "Square",
+      "Triangular with a sharp mesioincisal angle"
+     ],
+     "k": "A",
+     "explanation": "It is narrower, with a more rounded incisal edge.",
+     "lv": "e"
+    },
+    {
+     "q": "The mesial surface of the maxillary lateral incisor is:",
+     "o": [
+      "Slanted lingually",
+      "Straight, with a contact near the incisal third",
+      "Concave",
+      "Strongly convex"
+     ],
+     "k": "B",
+     "explanation": "The mesial outline is nearly straight, its contact high near the incisal third.",
+     "lv": "e"
+    },
+    {
+     "q": "Where the pulp cavity narrows abruptly from chamber to canal, the tooth usually:",
+     "o": [
+      "Lacks a pulp chamber",
+      "Has no apical foramen",
+      "Shows a constriction that the clinician must respect",
+      "Has a single wide canal"
+     ],
+     "k": "C",
+     "explanation": "An abrupt narrowing marks the transition; instrumentation must follow the taper.",
+     "lv": "m"
+    },
+    {
+     "q": "The incisal edge of the maxillary central incisor from the proximal aspect is:",
+     "o": [
+      "Entirely lingual to the root",
+      "At the cervical third",
+      "Flush with the lingual surface",
+      "Centered over the root with the crown bulk labially"
+     ],
+     "k": "D",
+     "explanation": "From the proximal view the crown's mass is labial and the incisal edge sits near the root axis.",
+     "lv": "m"
+    },
+    {
+     "q": "The incisal edge of an unworn maxillary central incisor lies:",
+     "o": [
+      "Lingual to the axis",
+      "Exactly on the axis",
+      "Slightly labial to the root's long axis at the incisal third",
+      "On the cervical line"
+     ],
+     "k": "C",
+     "explanation": "The crown's bulk is labial, so the edge sits near the axis with the crown mass labial.",
+     "lv": "m"
+    },
+    {
+     "q": "Which statement about the maxillary central incisor is false?",
+     "o": [
+      "It has three labial lobes",
+      "It is the widest tooth mesiodistally",
+      "Its mesioincisal angle is sharper than the distoincisal",
+      "It has two cusps"
+     ],
+     "k": "D",
+     "explanation": "It is an incisor with an incisal edge, not two cusps.",
+     "lv": "e"
+    },
+    {
+     "q": "Which of these surfaces of a maxillary central incisor is the narrowest?",
+     "o": [
+      "Distal",
+      "Mesial",
+      "Labial",
+      "Lingual"
+     ],
+     "k": "A",
+     "explanation": "The distal surface is narrower than the mesial.",
+     "lv": "e"
+    },
+    {
+     "q": "A tooth with a single straight root and a triangular crown is most likely:",
+     "o": [
+      "A mandibular first molar",
+      "A maxillary central incisor",
+      "A maxillary canine",
+      "A deciduous molar"
+     ],
+     "k": "B",
+     "explanation": "The maxillary central has a conical single root and a triangular cervical section.",
+     "lv": "e"
+    },
+    {
+     "q": "Which statement about the maxillary lateral incisor is false?",
+     "o": [
+      "Its root may curve distally",
+      "It is larger than the maxillary central in every dimension",
+      "It varies more than most teeth",
+      "Its lingual fossa is deeper than the central's"
+     ],
+     "k": "B",
+     "explanation": "It is smaller in all dimensions except root length.",
+     "lv": "m"
+    },
+    {
+     "q": "Which tooth would you expect to have the most variable crown form?",
+     "o": [
+      "Mandibular central incisor",
+      "Maxillary canine",
+      "Maxillary lateral incisor",
+      "Maxillary central incisor"
+     ],
+     "k": "C",
+     "explanation": "It varies more than any tooth except the third molar.",
+     "lv": "e"
+    }
+   ]
+  },
+  {
+   "id": "p3",
+   "name": "The permanent mandibular incisors",
+   "desc": "DDA101",
+   "items": [
+    {
+     "q": "Which is the smallest tooth in the mouth?",
+     "o": [
+      "Mandibular central incisor",
+      "Mandibular canine",
+      "Maxillary lateral incisor",
+      "Mandibular lateral incisor"
+     ],
+     "k": "A",
+     "explanation": "His text: the mandibular central incisor is the smallest tooth in the mouth.",
+     "lv": "e"
+    },
+    {
+     "q": "The mandibular central incisor, though the smallest tooth, has:",
+     "o": [
+      "No pulp chamber",
+      "A very large labiolingual dimension",
+      "The longest root",
+      "The widest contact area"
+     ],
+     "k": "B",
+     "explanation": "Its labiolingual dimension is very large relative to its mesiodistal width.",
+     "lv": "e"
+    },
+    {
+     "q": "The crown of the mandibular central incisor from the labial aspect is shaped like:",
+     "o": [
+      "A triangle with the base cervical",
+      "An oval",
+      "A trapezoid, narrow at the neck and wide incisally",
+      "A rectangle"
+     ],
+     "k": "C",
+     "explanation": "He describes it as a folded paper fan: narrow at the neck, widening toward the incisal edge.",
+     "lv": "e"
+    },
+    {
+     "q": "The mesial and distal contact areas of the mandibular central incisor are:",
+     "o": [
+      "On the lingual surface",
+      "At the cervical third",
+      "At different levels, the mesial more cervical",
+      "At the same level, both near the incisal line"
+     ],
+     "k": "D",
+     "explanation": "Both contacts lie at nearly the same level, close to the incisal edge.",
+     "lv": "e"
+    },
+    {
+     "q": "The crown of the mandibular central incisor is inclined:",
+     "o": [
+      "Lingually, so the incisal edge is lingual to the root axis",
+      "Not at all",
+      "Labially",
+      "Distally"
+     ],
+     "k": "A",
+     "explanation": "The labial face inclines lingually, bringing the incisal edge lingual to the root axis.",
+     "lv": "m"
+    },
+    {
+     "q": "The lingual surface of a mandibular incisor is:",
+     "o": [
+      "Absent",
+      "Smaller than the labial surface",
+      "Larger than the labial",
+      "Equal to the labial"
+     ],
+     "k": "B",
+     "explanation": "Small as it is, the lingual aspect is still smaller than the labial, as on the upper teeth.",
+     "lv": "e"
+    },
+    {
+     "q": "The lingual surface of the mandibular central incisor is:",
+     "o": [
+      "Covered with grooves",
+      "Marked by three lobes",
+      "Smooth, with a shallow fossa and little cingulum",
+      "Deeply excavated with a large cingulum"
+     ],
+     "k": "C",
+     "explanation": "The lingual surface is smooth and the cingulum is poorly developed.",
+     "lv": "e"
+    },
+    {
+     "q": "The root of the mandibular central incisor is:",
+     "o": [
+      "Bulbous",
+      "Round with two canals in most cases",
+      "Bifurcated",
+      "Flattened mesiodistally, with a single canal in most cases"
+     ],
+     "k": "D",
+     "explanation": "The root is narrow mesiodistally and flattened, with grooves on the proximal surfaces.",
+     "lv": "e"
+    },
+    {
+     "q": "The mandibular incisors differ from the maxillary incisors in that the crowns are:",
+     "o": [
+      "Narrower mesiodistally and the roots flatter",
+      "Wider and thicker",
+      "Curved labially",
+      "Larger in every dimension"
+     ],
+     "k": "A",
+     "explanation": "Mandibular incisors are narrow mesiodistally with flattened roots.",
+     "lv": "e"
+    },
+    {
+     "q": "The mandibular lateral incisor is:",
+     "o": [
+      "Identical in size",
+      "Larger than the mandibular central",
+      "Smaller than the mandibular central",
+      "The smallest anterior tooth"
+     ],
+     "k": "B",
+     "explanation": "The lateral is somewhat larger than the central, the reverse of the maxillary arrangement.",
+     "lv": "e"
+    },
+    {
+     "q": "The mandibular lateral incisor crown, from the labial aspect, is:",
+     "o": [
+      "Triangular",
+      "Square",
+      "Wider than the central and slightly asymmetric",
+      "Narrower and symmetric"
+     ],
+     "k": "C",
+     "explanation": "It is wider than the central and its outline is less symmetric, with a distal tilt.",
+     "lv": "e"
+    },
+    {
+     "q": "The incisal edge of the mandibular lateral incisor slopes:",
+     "o": [
+      "Upward toward the mesial",
+      "Steeply lingual",
+      "Flat",
+      "Upward toward the distal"
+     ],
+     "k": "D",
+     "explanation": "The incisal edge follows the crown's tilt, running slightly upward toward the distal.",
+     "lv": "m"
+    },
+    {
+     "q": "The mesial contact of the mandibular lateral incisor is:",
+     "o": [
+      "Near the incisal edge, like the central's",
+      "On the lingual surface",
+      "At the cervical third",
+      "Absent"
+     ],
+     "k": "A",
+     "explanation": "The mesial contact lies near the incisal edge; the distal contact is placed more cervically.",
+     "lv": "e"
+    },
+    {
+     "q": "The mandibular lateral incisor frequently has:",
+     "o": [
+      "Two roots",
+      "Two canals in a single root",
+      "Three roots",
+      "No pulp chamber"
+     ],
+     "k": "B",
+     "explanation": "His text: more commonly it has two canals in the single root.",
+     "lv": "h"
+    },
+    {
+     "q": "The pulp chamber of the mandibular incisor is:",
+     "o": [
+      "Wider mesiodistally",
+      "Absent in young teeth",
+      "Wide labiolingually and narrow mesiodistally",
+      "Round"
+     ],
+     "k": "C",
+     "explanation": "The chamber is wide labiolingually, narrow mesiodistally, because of the crown's shape.",
+     "lv": "m"
+    },
+    {
+     "q": "The pulp horn of the mandibular central incisor is usually:",
+     "o": [
+      "Blunted",
+      "Two in number",
+      "Absent",
+      "Prominent but single"
+     ],
+     "k": "D",
+     "explanation": "One prominent horn; the canal then tapers gently toward the apex.",
+     "lv": "m"
+    },
+    {
+     "q": "The pulp canal of a mandibular incisor may narrow abruptly:",
+     "o": [
+      "In the apical 3 to 4 mm of the root",
+      "At the cervical line",
+      "At the chamber roof",
+      "Nowhere"
+     ],
+     "k": "A",
+     "explanation": "It may taper gently or narrow abruptly in the last 3 to 4 mm before the apex.",
+     "lv": "h"
+    },
+    {
+     "q": "In cervical cross section, the root of the mandibular central incisor is:",
+     "o": [
+      "Triangular",
+      "Oval to elliptical, narrow mesiodistally",
+      "Figure of eight",
+      "Perfectly round"
+     ],
+     "k": "B",
+     "explanation": "The section is oval or elliptical; the more nearly round the root, the rounder the canal.",
+     "lv": "m"
+    },
+    {
+     "q": "Two separate canals may be found in the mandibular incisors because:",
+     "o": [
+      "The root is round",
+      "The pulp chamber is wide incisally",
+      "The root is flattened and the canal may divide",
+      "There are always two roots"
+     ],
+     "k": "C",
+     "explanation": "Flattened roots with a divided canal are the reason a second canal may be present.",
+     "lv": "m"
+    },
+    {
+     "q": "The mandibular incisors' crowns, viewed from the proximal aspect, show:",
+     "o": [
+      "Two cusps",
+      "A thin section",
+      "A circular outline",
+      "A thick labiolingual dimension with the crown bulk lingual to the root axis"
+     ],
+     "k": "D",
+     "explanation": "The crowns are thick labiolingually and inclined, with the incisal edge lingual to the root axis.",
+     "lv": "m"
+    },
+    {
+     "q": "Which anterior tooth has the narrowest mesiodistal crown dimension?",
+     "o": [
+      "Mandibular central incisor",
+      "Mandibular lateral incisor",
+      "Maxillary lateral incisor",
+      "Maxillary central incisor"
+     ],
+     "k": "A",
+     "explanation": "The mandibular central is the narrowest of all anterior crowns.",
+     "lv": "e"
+    },
+    {
+     "q": "The developmental depression on the root of a mandibular incisor is found on:",
+     "o": [
+      "The apex",
+      "The mesial and distal surfaces",
+      "The lingual surface only",
+      "The labial surface"
+     ],
+     "k": "B",
+     "explanation": "Proximal root surfaces carry shallow longitudinal depressions.",
+     "lv": "e"
+    },
+    {
+     "q": "The incisal edge of the mandibular central incisor is:",
+     "o": [
+      "Wide and curved",
+      "Pointed",
+      "Straight and narrow",
+      "Absent"
+     ],
+     "k": "C",
+     "explanation": "The edge is narrow and straight, its two angles nearly right angles.",
+     "lv": "e"
+    },
+    {
+     "q": "The mandibular lateral incisor's distal surface is:",
+     "o": [
+      "The same as the mesial",
+      "Flatter than the mesial",
+      "Concave",
+      "More convex than the mesial, with a more cervical contact"
+     ],
+     "k": "D",
+     "explanation": "The distal outline is more convex and its contact more cervical.",
+     "lv": "m"
+    },
+    {
+     "q": "Compared with maxillary incisors, mandibular incisors show:",
+     "o": [
+      "Less lingual anatomy and smaller cingula",
+      "Larger cingula",
+      "Deeper fossae",
+      "More prominent marginal ridges"
+     ],
+     "k": "A",
+     "explanation": "Their lingual surfaces are smoother with poorly developed cingula.",
+     "lv": "e"
+    },
+    {
+     "q": "The labial surface of a mandibular incisor is:",
+     "o": [
+      "Deeply grooved",
+      "Convex, with faint developmental lines",
+      "Flat",
+      "Concave"
+     ],
+     "k": "B",
+     "explanation": "It is gently convex with faint labial developmental markings.",
+     "lv": "e"
+    },
+    {
+     "q": "Which tooth's pulp cavity is most likely to be missed during endodontic access because of its narrow mesiodistal dimension?",
+     "o": [
+      "Maxillary first molar",
+      "Maxillary canine",
+      "Mandibular incisor",
+      "Maxillary central incisor"
+     ],
+     "k": "C",
+     "explanation": "The narrow, flattened mandibular incisor root hides a second canal that is easily missed.",
+     "lv": "m"
+    },
+    {
+     "q": "The mesiodistal dimension of the mandibular central incisor crown at the cervical line in his table is:",
+     "o": [
+      "7 mm",
+      "9.5 mm",
+      "5 mm",
+      "3.5 mm"
+     ],
+     "k": "D",
+     "explanation": "His table: 3.5 mm at the cervical line, 5 mm at the contact area.",
+     "lv": "m"
+    },
+    {
+     "q": "The labiolingual dimension of the mandibular central incisor at the cervical line in his table is:",
+     "o": [
+      "5.3 mm",
+      "7 mm",
+      "3.5 mm",
+      "9 mm"
+     ],
+     "k": "A",
+     "explanation": "L-L at cervical line 5.3 mm; at the crest of curvature 6 mm.",
+     "lv": "m"
+    },
+    {
+     "q": "The root length of the mandibular central incisor in his table is:",
+     "o": [
+      "14 mm",
+      "12.5 mm",
+      "17 mm",
+      "9.5 mm"
+     ],
+     "k": "B",
+     "explanation": "Crown 9.5 mm, root 12.5 mm for the mandibular central incisor.",
+     "lv": "m"
+    },
+    {
+     "q": "The mandibular lateral incisor crown length in his table is:",
+     "o": [
+      "10 mm",
+      "11 mm",
+      "9.5 mm",
+      "8 mm"
+     ],
+     "k": "C",
+     "explanation": "Crown 9.5 mm and root 14 mm for the mandibular lateral incisor.",
+     "lv": "m"
+    },
+    {
+     "q": "The mesiodistal width of the mandibular lateral incisor at the contact area is:",
+     "o": [
+      "6.5 mm",
+      "7 mm",
+      "4 mm",
+      "5.5 mm"
+     ],
+     "k": "D",
+     "explanation": "His table: 4 mm at the cervical line, 5.5 mm at the contact area.",
+     "lv": "m"
+    },
+    {
+     "q": "The curvature of the cervical line on the mesial surface of a mandibular incisor is:",
+     "o": [
+      "About 3 mm, greater than the distal",
+      "Zero",
+      "5 mm",
+      "About 1 mm, less than the distal"
+     ],
+     "k": "A",
+     "explanation": "His tables give about 3 mm mesially and 2 mm distally for mandibular incisors.",
+     "lv": "h"
+    },
+    {
+     "q": "A mandibular incisor crown viewed from the incisal aspect is:",
+     "o": [
+      "Circular",
+      "Triangular with the base labially",
+      "Crescent shaped",
+      "Rectangular"
+     ],
+     "k": "B",
+     "explanation": "From the incisal aspect the crown is triangular, wide labially and narrowing lingually.",
+     "lv": "m"
+    },
+    {
+     "q": "The contact between the mandibular central incisors is:",
+     "o": [
+      "Absent",
+      "On the lingual surface",
+      "Small and near the incisal edge",
+      "Broad and at the cervix"
+     ],
+     "k": "C",
+     "explanation": "The two central incisors meet mesially in a small contact near the incisal edge.",
+     "lv": "e"
+    },
+    {
+     "q": "Which statement about the mandibular lateral incisor is correct?",
+     "o": [
+      "It has two roots",
+      "It has no cingulum",
+      "Its two outlines are identical",
+      "Its mesial and distal outlines differ, giving a slight distal tilt"
+     ],
+     "k": "D",
+     "explanation": "The distal outline is fuller and the crown tilts distally, unlike the symmetric central.",
+     "lv": "m"
+    },
+    {
+     "q": "The pulp chamber of the mandibular lateral incisor compared with the central is:",
+     "o": [
+      "Larger",
+      "Smaller",
+      "The same",
+      "Absent"
+     ],
+     "k": "A",
+     "explanation": "Because the tooth is larger, its chamber is also larger.",
+     "lv": "e"
+    },
+    {
+     "q": "The root of the mandibular lateral incisor is:",
+     "o": [
+      "Round and thick",
+      "Somewhat larger than the central's, with the same flattened form",
+      "Bifurcated",
+      "Much shorter"
+     ],
+     "k": "B",
+     "explanation": "Its root is a little larger but keeps the flattened, grooved form.",
+     "lv": "e"
+    },
+    {
+     "q": "Which of these is a clinical reason to know the labiolingual thickness of a mandibular incisor?",
+     "o": [
+      "It sets the contact position",
+      "It fixes the eruption age",
+      "It is wide labiolingually while narrow mesiodistally, so access and preparation must follow that shape",
+      "It decides the number of cusps"
+     ],
+     "k": "C",
+     "explanation": "The wide labiolingual, narrow mesiodistal shape governs access and preparation.",
+     "lv": "m"
+    },
+    {
+     "q": "The lingual fossa of a mandibular incisor is:",
+     "o": [
+      "Absent",
+      "Divided into two",
+      "Deep with a strong cingulum",
+      "Shallow and smooth"
+     ],
+     "k": "D",
+     "explanation": "The lingual surface is shallow and smooth, with a weak cingulum.",
+     "lv": "e"
+    },
+    {
+     "q": "The incisal ridge of a mandibular incisor, before wear, is:",
+     "o": [
+      "Rounded, with mamelons",
+      "Flat",
+      "Sharp",
+      "Cusped"
+     ],
+     "k": "A",
+     "explanation": "Newly erupted incisors show rounded incisal ridges with mamelons.",
+     "lv": "e"
+    },
+    {
+     "q": "From the proximal aspect, the crown of a mandibular incisor is:",
+     "o": [
+      "Rectangular",
+      "Wedge shaped, thickest at the cervical third",
+      "Thickest at the incisal edge",
+      "Circular"
+     ],
+     "k": "B",
+     "explanation": "It is wedge shaped, thickest cervically and thinning toward the incisal edge.",
+     "lv": "e"
+    },
+    {
+     "q": "The mandibular central incisor's mesial and distal outlines from the labial aspect are:",
+     "o": [
+      "Convex outward",
+      "Asymmetric, the distal much fuller",
+      "Nearly symmetric, both tapering to the cervix",
+      "Parallel"
+     ],
+     "k": "C",
+     "explanation": "The central is the most symmetric of the incisors.",
+     "lv": "e"
+    },
+    {
+     "q": "Which incisor is most likely to show a bifurcated canal in the apical third?",
+     "o": [
+      "Maxillary lateral incisor",
+      "Deciduous incisor",
+      "Maxillary central incisor",
+      "Mandibular incisor"
+     ],
+     "k": "D",
+     "explanation": "The flattened mandibular root may divide into two canals near the apex.",
+     "lv": "m"
+    },
+    {
+     "q": "The labial surface of the mandibular lateral incisor compared with the central is:",
+     "o": [
+      "Slightly wider with a distal twist",
+      "Concave",
+      "Narrower",
+      "Identical"
+     ],
+     "k": "A",
+     "explanation": "It is wider and shows a distal twist of the crown.",
+     "lv": "e"
+    },
+    {
+     "q": "The cingulum of a mandibular incisor is:",
+     "o": [
+      "Split in two",
+      "Small and smooth",
+      "Large and pointed",
+      "Absent"
+     ],
+     "k": "B",
+     "explanation": "The cingulum is small, poorly developed and smooth.",
+     "lv": "e"
+    },
+    {
+     "q": "The pulp horns of the mandibular lateral incisor are:",
+     "o": [
+      "Three in number",
+      "Blunted",
+      "Prominent",
+      "Absent"
+     ],
+     "k": "C",
+     "explanation": "His text: the pulp horns are prominent in the mandibular lateral incisor.",
+     "lv": "m"
+    },
+    {
+     "q": "Which dimension is greater in a mandibular incisor crown: labiolingual or mesiodistal?",
+     "o": [
+      "Mesiodistal",
+      "They are equal",
+      "Neither can be measured",
+      "Labiolingual"
+     ],
+     "k": "D",
+     "explanation": "The crown is thicker labiolingually than it is wide mesiodistally.",
+     "lv": "e"
+    },
+    {
+     "q": "The mandibular central incisor's root is:",
+     "o": [
+      "Short and bulbous",
+      "Bifurcated",
+      "Round with two canals usually",
+      "Flattened mesiodistally with a single canal usually"
+     ],
+     "k": "D",
+     "explanation": "Flattened root, one canal usually, though a second may be present.",
+     "lv": "e"
+    },
+    {
+     "q": "In the mandibular incisors, the lingual surface compared with the labial is:",
+     "o": [
+      "Smaller and smoother",
+      "Absent",
+      "Identical",
+      "Larger and rougher"
+     ],
+     "k": "A",
+     "explanation": "Smaller and smoother with a weak cingulum.",
+     "lv": "e"
+    }
+   ]
+  },
+  {
+   "id": "p4",
+   "name": "The permanent canines",
+   "desc": "DDA101",
+   "items": [
+    {
+     "q": "The canines are called the cornerstones of the dental arches because:",
+     "o": [
+      "They sit at the corners of the mouth, the third tooth from the median line",
+      "They erupt last",
+      "They have two cusps",
+      "They are the smallest teeth"
+     ],
+     "k": "A",
+     "explanation": "His text: they stand at the corners of the mouth, each the third tooth from the median line.",
+     "lv": "e"
+    },
+    {
+     "q": "Which teeth are the longest in the mouth?",
+     "o": [
+      "Third molars",
+      "Canines",
+      "First premolars",
+      "Central incisors"
+     ],
+     "k": "B",
+     "explanation": "The canines are the longest teeth, with crowns usually as long as the central incisors'.",
+     "lv": "e"
+    },
+    {
+     "q": "The canine is the only tooth with:",
+     "o": [
+      "A single root",
+      "Two cusps",
+      "A single fine cusp tip",
+      "A cingulum"
+     ],
+     "k": "C",
+     "explanation": "All the chewing force of a canine lands on one small area at its single cusp tip.",
+     "lv": "e"
+    },
+    {
+     "q": "The crown length of the maxillary canine in his table is:",
+     "o": [
+      "9 mm",
+      "13 mm",
+      "11 mm",
+      "10 mm"
+     ],
+     "k": "D",
+     "explanation": "Crown 10 mm, root 17 mm, the longest root in the mouth.",
+     "lv": "m"
+    },
+    {
+     "q": "The root length of the maxillary canine in his table is:",
+     "o": [
+      "17 mm",
+      "12.5 mm",
+      "14 mm",
+      "13 mm"
+     ],
+     "k": "A",
+     "explanation": "His table gives 17 mm for the maxillary canine root.",
+     "lv": "m"
+    },
+    {
+     "q": "The labiolingual measurement of the maxillary canine crown is about:",
+     "o": [
+      "The same as the central incisor",
+      "1 mm greater than that of the maxillary central incisor",
+      "2 mm less than the central incisor",
+      "Twice the central incisor"
+     ],
+     "k": "B",
+     "explanation": "His text: about 1 mm greater than the maxillary central incisor.",
+     "lv": "m"
+    },
+    {
+     "q": "The labial outline of the maxillary canine crown is:",
+     "o": [
+      "An oval",
+      "A triangle",
+      "A series of curves or arcs, except at the cusp tip",
+      "A straight line"
+     ],
+     "k": "C",
+     "explanation": "He describes the labial or lingual outline as a series of arcs broken only by the cusp tip.",
+     "lv": "e"
+    },
+    {
+     "q": "The mesial slope of the maxillary canine cusp is:",
+     "o": [
+      "Equal to the distal slope",
+      "Longer than the distal slope",
+      "Vertical",
+      "Shorter than the distal slope"
+     ],
+     "k": "D",
+     "explanation": "The mesial slope is shorter, the distal slope longer, which places the cusp tip mesially.",
+     "lv": "m"
+    },
+    {
+     "q": "The cusp tip of the maxillary canine is located:",
+     "o": [
+      "Mesial to the center of the crown and labially",
+      "Distal to the center",
+      "Centered over the root",
+      "Lingual to the crown"
+     ],
+     "k": "A",
+     "explanation": "The tip is lifted mesially and labially, which is why the incisal view shows the whole palatal surface.",
+     "lv": "m"
+    },
+    {
+     "q": "From the incisal aspect, the cusp of the maxillary canine is:",
+     "o": [
+      "A ridge",
+      "A four-sided elevation with a tip in the middle, pyramidal",
+      "A flat plane",
+      "A cone"
+     ],
+     "k": "B",
+     "explanation": "He calls it a pyramidal shape, a four-sided elevation with its tip in the middle.",
+     "lv": "m"
+    },
+    {
+     "q": "The lingual surface of the maxillary canine shows:",
+     "o": [
+      "Only a fossa",
+      "No ridges",
+      "A cingulum, a lingual ridge and two fossae",
+      "Two cusps"
+     ],
+     "k": "C",
+     "explanation": "A lingual ridge runs from the cingulum to the cusp tip, flanked by mesial and distal fossae.",
+     "lv": "e"
+    },
+    {
+     "q": "The mesial contact of the maxillary canine is with:",
+     "o": [
+      "The first premolar",
+      "The central incisor",
+      "The second premolar",
+      "The lateral incisor"
+     ],
+     "k": "D",
+     "explanation": "The mesial half of the crown contacts the lateral incisor, the distal half the first premolar.",
+     "lv": "e"
+    },
+    {
+     "q": "The distal contact of the maxillary canine is with:",
+     "o": [
+      "The first premolar",
+      "The second premolar",
+      "The second molar",
+      "The lateral incisor"
+     ],
+     "k": "A",
+     "explanation": "The distal half of the canine crown contacts the first premolar.",
+     "lv": "e"
+    },
+    {
+     "q": "The pulp cavity of the maxillary canine is:",
+     "o": [
+      "Wider mesiodistally",
+      "Much narrower mesiodistally than labiolingually",
+      "Absent in the crown",
+      "Round"
+     ],
+     "k": "B",
+     "explanation": "His text: the pulp cavity is much narrower in the mesiodistal aspect.",
+     "lv": "m"
+    },
+    {
+     "q": "The root of the maxillary canine in cross section at the cervix is:",
+     "o": [
+      "Figure of eight",
+      "Triangular",
+      "Oval",
+      "Round"
+     ],
+     "k": "C",
+     "explanation": "In cervical cross section the root and pulp cavity are oval.",
+     "lv": "e"
+    },
+    {
+     "q": "The apical portion of the maxillary canine root:",
+     "o": [
+      "Curves mesially in every case",
+      "Is bifurcated",
+      "Is always straight",
+      "Often curves distally"
+     ],
+     "k": "D",
+     "explanation": "A mesial or distal curve may be present, and the foramen may exit at the tip or to one side.",
+     "lv": "m"
+    },
+    {
+     "q": "The cuspid eminence is:",
+     "o": [
+      "A bony ridge over the labial portion of the canine root",
+      "The cusp tip itself",
+      "A pulp horn",
+      "A ridge on the crown"
+     ],
+     "k": "A",
+     "explanation": "The canine eminence is the bone ridge over the labial part of the canine root.",
+     "lv": "e"
+    },
+    {
+     "q": "The mandibular canine crown, compared with the maxillary canine, is:",
+     "o": [
+      "The same size",
+      "Narrower and slightly shorter, but the root is as long",
+      "Larger in every dimension",
+      "Shorter with a shorter root"
+     ],
+     "k": "B",
+     "explanation": "His text: the mandibular canine crown is narrower, the root the same length as the maxillary canine's.",
+     "lv": "e"
+    },
+    {
+     "q": "The root length of the mandibular canine in his table is:",
+     "o": [
+      "17 mm",
+      "12.5 mm",
+      "16 mm",
+      "14 mm"
+     ],
+     "k": "C",
+     "explanation": "Crown 11 mm, root 16 mm for the mandibular canine.",
+     "lv": "m"
+    },
+    {
+     "q": "The cusp of the mandibular canine compared with the maxillary canine is:",
+     "o": [
+      "The same",
+      "More pointed",
+      "Absent",
+      "Less well developed"
+     ],
+     "k": "D",
+     "explanation": "His text: the cusp is not as well developed as the maxillary canine's.",
+     "lv": "e"
+    },
+    {
+     "q": "The lingual surface of the mandibular canine has:",
+     "o": [
+      "A poorly developed cingulum, a faint lingual ridge and shallow fossae",
+      "Two ridges",
+      "A large cingulum",
+      "No fossa"
+     ],
+     "k": "A",
+     "explanation": "He lists poorly developed cingulum and lingual ridge, shallow fossae, lingual convergence.",
+     "lv": "e"
+    },
+    {
+     "q": "The mesiodistal width of the maxillary canine at the contact area in his table is:",
+     "o": [
+      "8 mm",
+      "7.5 mm",
+      "5.5 mm",
+      "7 mm"
+     ],
+     "k": "B",
+     "explanation": "His table: 5.5 mm at the cervical line, 7.5 mm at the contact area.",
+     "lv": "m"
+    },
+    {
+     "q": "The labiolingual width of the maxillary canine at the crest of curvature is:",
+     "o": [
+      "9 mm",
+      "7 mm",
+      "8 mm",
+      "6 mm"
+     ],
+     "k": "C",
+     "explanation": "L-P at cervical line 7 mm; at crest of curvature 8 mm.",
+     "lv": "m"
+    },
+    {
+     "q": "The mesiodistal width of the mandibular canine at the contact area is:",
+     "o": [
+      "5.5 mm",
+      "6 mm",
+      "8 mm",
+      "7 mm"
+     ],
+     "k": "D",
+     "explanation": "His table: 5.5 mm at the cervical line, 7 mm at the contact area.",
+     "lv": "m"
+    },
+    {
+     "q": "The curvature of the cervical line on the mesial surface of a canine is about:",
+     "o": [
+      "2.5 mm",
+      "4 mm",
+      "3.5 mm",
+      "1 mm"
+     ],
+     "k": "A",
+     "explanation": "His tables give about 2.5 mm mesially and 1 to 1.5 mm distally for the canines.",
+     "lv": "h"
+    },
+    {
+     "q": "The canine's function in the arch is to:",
+     "o": [
+      "Nothing mechanical",
+      "Support the incisors and premolars and guide the teeth into intercuspation",
+      "Cut like an incisor only",
+      "Grind food like a molar"
+     ],
+     "k": "B",
+     "explanation": "His text: canines support incisors and premolars and guide the teeth into the intercuspal position.",
+     "lv": "e"
+    },
+    {
+     "q": "The canine's root gives it:",
+     "o": [
+      "A shorter lever",
+      "No advantage",
+      "Extra anchorage for its tearing function",
+      "Less anchorage than an incisor"
+     ],
+     "k": "C",
+     "explanation": "The long, strongly developed root furnishes extra anchorage.",
+     "lv": "e"
+    },
+    {
+     "q": "A canine whose root shows unusual curvature is described in his list as:",
+     "o": [
+      "The normal form",
+      "A sign of age",
+      "A malformation always",
+      "A variation to note before extraction"
+     ],
+     "k": "D",
+     "explanation": "His variation list includes a root with unusual curvature, which matters for extraction.",
+     "lv": "m"
+    },
+    {
+     "q": "From the labial aspect, the crown of the maxillary canine is:",
+     "o": [
+      "Trapezoidal, bounded by the cervical line below and the cusp above",
+      "Square",
+      "Circular",
+      "Triangular"
+     ],
+     "k": "A",
+     "explanation": "He describes the labial outline as trapezoidal with the cervical line and cusp as boundaries.",
+     "lv": "e"
+    },
+    {
+     "q": "The incisal edge of a canine is replaced by:",
+     "o": [
+      "Three mamelons",
+      "A cusp with two slopes meeting at the tip",
+      "Two cusps",
+      "A flat ridge"
+     ],
+     "k": "B",
+     "explanation": "The canine crown ends in a single cusp, not an incisal edge.",
+     "lv": "e"
+    },
+    {
+     "q": "The mesial marginal ridge of the maxillary canine is:",
+     "o": [
+      "The same length",
+      "Absent",
+      "Shorter than the distal marginal ridge",
+      "Longer than the distal"
+     ],
+     "k": "C",
+     "explanation": "Because the cusp tip is mesial, the mesial marginal ridge is shorter.",
+     "lv": "m"
+    },
+    {
+     "q": "The lingual ridge of a canine runs:",
+     "o": [
+      "Along the root",
+      "Across the fossa",
+      "Around the cervix",
+      "From the cingulum to the cusp tip"
+     ],
+     "k": "D",
+     "explanation": "The lingual ridge divides the lingual fossa, running from cingulum to cusp tip.",
+     "lv": "e"
+    },
+    {
+     "q": "The pulp chamber of the maxillary canine is:",
+     "o": [
+      "Small in relation to the crown's bulk, following the outline of the tooth",
+      "Absent",
+      "Very large",
+      "Two in number"
+     ],
+     "k": "A",
+     "explanation": "The chamber follows the tooth's outline and is narrow mesiodistally.",
+     "lv": "e"
+    },
+    {
+     "q": "The mandibular canine's mesial surface, compared with the maxillary canine's, is:",
+     "o": [
+      "More convex",
+      "Flatter and narrower",
+      "Concave",
+      "Identical"
+     ],
+     "k": "B",
+     "explanation": "The mandibular canine is narrower mesiodistally with flatter proximal surfaces.",
+     "lv": "e"
+    },
+    {
+     "q": "The incisal view of a maxillary canine shows:",
+     "o": [
+      "Two cusps",
+      "A thin crown",
+      "A thick crown, wider labiolingually than mesiodistally",
+      "A circular outline"
+     ],
+     "k": "C",
+     "explanation": "The crown is thick labiolingually, its greatest dimension.",
+     "lv": "e"
+    },
+    {
+     "q": "Which canine statement is correct?",
+     "o": [
+      "The mandibular canine root is much shorter",
+      "The mandibular canine has two cusps",
+      "The maxillary canine has no cusp",
+      "The mandibular canine root is as long as the maxillary canine's"
+     ],
+     "k": "D",
+     "explanation": "His text: the mandibular canine's root is the same length as the maxillary canine's.",
+     "lv": "e"
+    },
+    {
+     "q": "A canine with a large crown and a short root, in his list of variations, is:",
+     "o": [
+      "Variation 7",
+      "Variation 1",
+      "The normal form",
+      "A malformed tooth always"
+     ],
+     "k": "A",
+     "explanation": "His list of variations names large crown with short root as one pattern.",
+     "lv": "h"
+    },
+    {
+     "q": "The cusp tip of a canine, viewed from the incisal aspect, lies:",
+     "o": [
+      "On the cervical line",
+      "Near the middle of the crown, slightly mesial and labial",
+      "At the distal corner",
+      "At the lingual margin"
+     ],
+     "k": "B",
+     "explanation": "The tip sits centrally but is lifted mesially and labially.",
+     "lv": "m"
+    },
+    {
+     "q": "Which surface of the canine crown is most convex?",
+     "o": [
+      "Distal",
+      "Mesial",
+      "Labial",
+      "Lingual"
+     ],
+     "k": "C",
+     "explanation": "The labial surface is strongly convex; the lingual is divided by ridges.",
+     "lv": "e"
+    },
+    {
+     "q": "The canine's contact with the lateral incisor is:",
+     "o": [
+      "Distal",
+      "At the cervix",
+      "On the lingual surface",
+      "Mesial, near the junction of the incisal and middle thirds"
+     ],
+     "k": "D",
+     "explanation": "The mesial contact sits high on the crown, near the incisal third.",
+     "lv": "e"
+    },
+    {
+     "q": "In the canine, the pulp horn:",
+     "o": [
+      "Follows the cusp, and is single",
+      "Is absent",
+      "Is two in number",
+      "Is blunted in youth"
+     ],
+     "k": "A",
+     "explanation": "A single pulp horn follows the cusp into the crown.",
+     "lv": "e"
+    },
+    {
+     "q": "The canine's root is best described as:",
+     "o": [
+      "Curved 90 degrees",
+      "Long, conical, strongly developed, with a blunt apex",
+      "Bifurcated",
+      "Short and bulbous"
+     ],
+     "k": "B",
+     "explanation": "A long conical root with a strong development and blunt apex.",
+     "lv": "e"
+    },
+    {
+     "q": "The distal slope of the maxillary canine cusp is longer because:",
+     "o": [
+      "The distal cusp is higher",
+      "Of wear",
+      "The cusp tip is placed mesially",
+      "The crown is wider distally"
+     ],
+     "k": "C",
+     "explanation": "The mesial slope is short and the distal long because the tip sits mesially.",
+     "lv": "m"
+    },
+    {
+     "q": "Which of the canines has a more prominent cingulum?",
+     "o": [
+      "Mandibular canine",
+      "Neither has one",
+      "Both equal",
+      "Maxillary canine"
+     ],
+     "k": "D",
+     "explanation": "The maxillary canine's lingual anatomy is more developed; the mandibular's cingulum is poorly developed.",
+     "lv": "e"
+    },
+    {
+     "q": "The canine eminence matters clinically because:",
+     "o": [
+      "It marks the root's labial position under the bone",
+      "It shows the contact point",
+      "It gives the eruption date",
+      "It marks the pulp horn"
+     ],
+     "k": "A",
+     "explanation": "The bony ridge follows the labial position of the canine root.",
+     "lv": "m"
+    },
+    {
+     "q": "Which statement about canine contacts is correct?",
+     "o": [
+      "They contact two premolars",
+      "They contact the lateral incisor mesially and the first premolar distally",
+      "They contact only the lateral incisor",
+      "They have no contacts"
+     ],
+     "k": "B",
+     "explanation": "Mesially the lateral incisor, distally the first premolar.",
+     "lv": "e"
+    },
+    {
+     "q": "The canine crown from the proximal aspect is:",
+     "o": [
+      "Rectangular",
+      "Circular",
+      "Wedge shaped, thickest at the cervical third",
+      "Thin at the cervix"
+     ],
+     "k": "C",
+     "explanation": "Like other anterior teeth, the crown thickens cervically.",
+     "lv": "e"
+    },
+    {
+     "q": "The labial surface of the mandibular canine compared with the maxillary is:",
+     "o": [
+      "Concave",
+      "More convex",
+      "Identical",
+      "Flatter and narrower"
+     ],
+     "k": "D",
+     "explanation": "The mandibular canine's labial surface is flatter and the crown narrower.",
+     "lv": "e"
+    },
+    {
+     "q": "Which structure is present on the lingual surface of a canine but not on a mandibular incisor?",
+     "o": [
+      "A well marked lingual ridge",
+      "A cingulum",
+      "A cervical line",
+      "A fossa"
+     ],
+     "k": "A",
+     "explanation": "The canine has a distinct lingual ridge running to the cusp tip.",
+     "lv": "m"
+    },
+    {
+     "q": "The canine's single cusp means that chewing force:",
+     "o": [
+      "Is absent",
+      "Is concentrated on one small area",
+      "Falls on the incisal edge",
+      "Is spread over a broad surface"
+     ],
+     "k": "B",
+     "explanation": "All the force lands on the small area of the cusp tip, which is why the root is so strong.",
+     "lv": "e"
+    },
+    {
+     "q": "Which tooth has a cingulum, a lingual fossa and a lingual ridge?",
+     "o": [
+      "Deciduous molar",
+      "Maxillary canine",
+      "Maxillary central incisor only",
+      "Mandibular first molar"
+     ],
+     "k": "B",
+     "explanation": "The canine has all three, the incisors have the cingulum and fossa but a weak ridge.",
+     "lv": "m"
+    },
+    {
+     "q": "Which statement about the canine is false?",
+     "o": [
+      "It is the longest tooth",
+      "It has two cusps",
+      "Its root gives extra anchorage",
+      "Its cusp tip is the only one of its kind in the mouth"
+     ],
+     "k": "B",
+     "explanation": "The canine has a single cusp.",
+     "lv": "e"
+    },
+    {
+     "q": "The canine's distal contact with the first premolar lies:",
+     "o": [
+      "At the same level",
+      "More incisally than the mesial contact",
+      "More cervically than the mesial contact",
+      "On the lingual surface"
+     ],
+     "k": "C",
+     "explanation": "The distal contact is placed more cervically because the distal half of the crown is longer.",
+     "lv": "e"
+    },
+    {
+     "q": "Which pair of teeth is most similar in form?",
+     "o": [
+      "Maxillary central and mandibular central",
+      "Maxillary central and maxillary lateral",
+      "Maxillary lateral and mandibular lateral",
+      "Maxillary canine and mandibular canine"
+     ],
+     "k": "D",
+     "explanation": "The mandibular canine is described by comparison with the maxillary canine.",
+     "lv": "e"
+    }
+   ]
+  },
+  {
+   "id": "p5",
+   "name": "The slides and the data",
+   "desc": "DDA101",
+   "items": [
+    {
+     "q": "Which tooth has the longest root of all the teeth in his tables?",
+     "o": [
+      "Mandibular canine",
+      "Maxillary central incisor",
+      "Maxillary canine",
+      "Maxillary lateral incisor"
+     ],
+     "k": "C",
+     "explanation": "17 mm for the maxillary canine, the longest in the tables.",
+     "lv": "m"
+    },
+    {
+     "q": "Comparing crown lengths in his tables, which pair is equal?",
+     "o": [
+      "Maxillary central and maxillary canine, 10.5 against 10",
+      "Mandibular canine and maxillary central, 11 and 10.5",
+      "Maxillary lateral and mandibular central, 9 and 9.5",
+      "Mandibular central and maxillary lateral, 9.5 against 9"
+     ],
+     "k": "D",
+     "explanation": "The maxillary lateral is 9 mm and the mandibular central 9.5 mm, the closest pair; the canine crowns differ.",
+     "lv": "h"
+    },
+    {
+     "q": "Which tooth has the greatest mesiodistal width at the contact area?",
+     "o": [
+      "Maxillary central incisor",
+      "Mandibular central incisor",
+      "Mandibular lateral incisor",
+      "Maxillary canine"
+     ],
+     "k": "A",
+     "explanation": "8.5 mm for the maxillary central incisor, the widest in his tables.",
+     "lv": "m"
+    },
+    {
+     "q": "Which tooth has the smallest mesiodistal width at the contact area?",
+     "o": [
+      "Maxillary central incisor",
+      "Mandibular central incisor",
+      "Maxillary lateral incisor",
+      "Mandibular lateral incisor"
+     ],
+     "k": "B",
+     "explanation": "5 mm for the mandibular central incisor.",
+     "lv": "m"
+    },
+    {
+     "q": "The labiolingual dimension at the crest of curvature is greatest in which tooth of his tables?",
+     "o": [
+      "Maxillary central incisor",
+      "Mandibular lateral incisor",
+      "Maxillary canine",
+      "Mandibular canine"
+     ],
+     "k": "C",
+     "explanation": "8 mm for the maxillary canine, the greatest in the tables.",
+     "lv": "m"
+    },
+    {
+     "q": "The curvature of the cervical line is generally:",
+     "o": [
+      "Equal on both surfaces",
+      "Absent on anterior teeth",
+      "Greater on the distal surface",
+      "Greater on the mesial surface than on the distal"
+     ],
+     "k": "D",
+     "explanation": "In every table the mesial curvature exceeds the distal.",
+     "lv": "e"
+    },
+    {
+     "q": "The smallest cervical line curvature in his tables belongs to which surface of which tooth?",
+     "o": [
+      "Distal of the mandibular canine",
+      "Mesial of the maxillary central",
+      "Distal of the maxillary canine",
+      "Mesial of the mandibular central"
+     ],
+     "k": "A",
+     "explanation": "1 mm, the distal of the mandibular canine.",
+     "lv": "h"
+    },
+    {
+     "q": "Which statement about the measurement tables is correct?",
+     "o": [
+      "Each table has four values",
+      "Each tooth has eight values: two lengths, two mesiodistal, two labiolingual and two curvatures",
+      "The tables give no curvatures",
+      "Each table lists only lengths"
+     ],
+     "k": "B",
+     "explanation": "Crown and root length, M-D at cervical line and contact area, L-P at cervical line and crest, and two curvatures.",
+     "lv": "m"
+    },
+    {
+     "q": "A tooth with a crown length of 11 mm and a root of 16 mm is the:",
+     "o": [
+      "Maxillary central incisor",
+      "Mandibular lateral incisor",
+      "Mandibular canine",
+      "Maxillary canine"
+     ],
+     "k": "C",
+     "explanation": "His table for the mandibular canine: 11 mm crown, 16 mm root.",
+     "lv": "m"
+    },
+    {
+     "q": "Which tooth has a root 1 mm longer than the maxillary canine's?",
+     "o": [
+      "Maxillary central",
+      "Mandibular canine",
+      "Mandibular lateral",
+      "None, the maxillary canine root is the longest"
+     ],
+     "k": "D",
+     "explanation": "No tooth in his tables exceeds the maxillary canine's 17 mm root.",
+     "lv": "h"
+    },
+    {
+     "q": "The universal numbering system, the two-digit system and Palmer are:",
+     "o": [
+      "Three systems for naming the same teeth",
+      "Three ways to measure teeth",
+      "Three stages of eruption",
+      "Three kinds of dentition"
+     ],
+     "k": "A",
+     "explanation": "The slide groups them as the three numbering systems for the same teeth.",
+     "lv": "e"
+    },
+    {
+     "q": "In the universal system the permanent teeth are numbered from:",
+     "o": [
+      "The maxillary left central incisor",
+      "The maxillary right third molar to the mandibular right third molar",
+      "The mandibular left third molar",
+      "The midline outward"
+     ],
+     "k": "B",
+     "explanation": "Numbering begins at the maxillary right third molar and ends at the mandibular right third molar.",
+     "lv": "e"
+    },
+    {
+     "q": "In the two-digit system the quadrants are numbered:",
+     "o": [
+      "1 to 4 for the primary",
+      "5 to 8 for the permanent",
+      "1 to 4 for the permanent dentition and 5 to 8 for the primary",
+      "1 to 8 for both"
+     ],
+     "k": "C",
+     "explanation": "Permanent quadrants 1 to 4, primary 5 to 8.",
+     "lv": "m"
+    },
+    {
+     "q": "The Palmer notation writes the tooth number:",
+     "o": [
+      "With two digits",
+      "With a Roman numeral",
+      "With a letter",
+      "With a bracket and a number per side"
+     ],
+     "k": "D",
+     "explanation": "Palmer uses a bracket symbol with a number for each side of the mouth.",
+     "lv": "e"
+    },
+    {
+     "q": "On a slide, the distal aspect of the maxillary central incisor shows a cervical line that is:",
+     "o": [
+      "Less curved than at the mesial aspect",
+      "Absent",
+      "Straight",
+      "More curved than at the mesial aspect"
+     ],
+     "k": "A",
+     "explanation": "The slide states the distal cervical line is less curved than the mesial.",
+     "lv": "m"
+    },
+    {
+     "q": "A conical-shaped root, according to the slides, allows:",
+     "o": [
+      "Greater anchorage",
+      "Rotation movement",
+      "Faster eruption",
+      "Better contact"
+     ],
+     "k": "B",
+     "explanation": "The slide links a conical root with rotation.",
+     "lv": "m"
+    },
+    {
+     "q": "The palatal convergence of the maxillary central incisor is bounded by:",
+     "o": [
+      "The contact areas",
+      "The cingulum only",
+      "The mesial and distal marginal ridges, the M fossa and the incisal ridge",
+      "The root canal"
+     ],
+     "k": "C",
+     "explanation": "The slide lists those boundaries for the palatal convergence.",
+     "lv": "h"
+    },
+    {
+     "q": "The canine eminence on the slide is described as:",
+     "o": [
+      "A ridge on the crown",
+      "A groove on the root",
+      "The cusp tip",
+      "A bone ridge over the labial portion of the canine root"
+     ],
+     "k": "D",
+     "explanation": "Bone ridge over the labial portion of the canine root.",
+     "lv": "e"
+    },
+    {
+     "q": "A maxillary canine crown described as trapezoid in shape has:",
+     "o": [
+      "Mesial and distal slopes of the cusp",
+      "A flat incisal edge",
+      "Two cusps",
+      "No cingulum"
+     ],
+     "k": "A",
+     "explanation": "The slide links the trapezoid shape with the mesial and distal cusp slopes.",
+     "lv": "m"
+    },
+    {
+     "q": "On the slide, the mandibular canine shows a deeper cervical line and:",
+     "o": [
+      "Two cusps",
+      "A deeper root with a more irregular distomarginal ridge",
+      "No cingulum",
+      "A shorter root"
+     ],
+     "k": "B",
+     "explanation": "Deeper cervical line, deeper root, more irregular DMR.",
+     "lv": "h"
+    },
+    {
+     "q": "On the slide, the mesial surface of the mandibular canine shows a conical shaped root with:",
+     "o": [
+      "No apex",
+      "A bifurcation",
+      "A blunted apex",
+      "A sharp apex"
+     ],
+     "k": "C",
+     "explanation": "Conical root with a blunted apex on the mesial surface.",
+     "lv": "h"
+    },
+    {
+     "q": "The main differences between the mandibular central and lateral incisors, according to the slide, are:",
+     "o": [
+      "Presence of a cingulum",
+      "Number of roots",
+      "Eruption time",
+      "Size and the shape of the incisal edge and contacts"
+     ],
+     "k": "D",
+     "explanation": "The slide lists the differences as size and the incisal and contact outline.",
+     "lv": "m"
+    },
+    {
+     "q": "The lingual aspect of a mandibular incisor on the slide shows:",
+     "o": [
+      "Lingual convergence, mesial and distal marginal ridges and a V-shaped fossa",
+      "A lingual ridge",
+      "A large cingulum",
+      "Two fossae"
+     ],
+     "k": "A",
+     "explanation": "Lingual convergence with marginal ridges and a Vshaped fossa.",
+     "lv": "m"
+    },
+    {
+     "q": "In his tables, the tooth with the shortest crown is:",
+     "o": [
+      "Mandibular central at 9.5 mm",
+      "Maxillary lateral incisor at 9 mm",
+      "Mandibular canine at 11 mm",
+      "Maxillary central at 10.5 mm"
+     ],
+     "k": "B",
+     "explanation": "9 mm, the maxillary lateral incisor.",
+     "lv": "h"
+    },
+    {
+     "q": "Which tooth's root is about 1.5 times its crown length in his tables?",
+     "o": [
+      "Maxillary central, 13 against 10.5",
+      "Mandibular central, 12.5 against 9.5",
+      "Maxillary canine, 17 against 10",
+      "Maxillary lateral, 13 against 9"
+     ],
+     "k": "C",
+     "explanation": "The maxillary canine has the largest root to crown ratio in the tables.",
+     "lv": "h"
+    },
+    {
+     "q": "The term proximal contact area refers to:",
+     "o": [
+      "The root apex",
+      "The incisal edge",
+      "The cervical line",
+      "The part of a proximal surface touching the adjacent tooth"
+     ],
+     "k": "D",
+     "explanation": "It is the area of contact between adjacent teeth in the arch.",
+     "lv": "e"
+    },
+    {
+     "q": "Which structure marks the junction of crown and root on the outside of the tooth?",
+     "o": [
+      "The cementoenamel junction",
+      "The pulp horn",
+      "The marginal ridge",
+      "The apical foramen"
+     ],
+     "k": "A",
+     "explanation": "The CEJ, or cervical line, is where enamel meets cementum.",
+     "lv": "e"
+    },
+    {
+     "q": "Enamel covers:",
+     "o": [
+      "The pulp chamber",
+      "The crown",
+      "The whole tooth",
+      "The root"
+     ],
+     "k": "B",
+     "explanation": "Enamel covers the crown, cementum covers the root.",
+     "lv": "e"
+    },
+    {
+     "q": "Cementum covers:",
+     "o": [
+      "The crown",
+      "The pulp",
+      "The root",
+      "The cingulum"
+     ],
+     "k": "C",
+     "explanation": "The root is covered by cementum.",
+     "lv": "e"
+    },
+    {
+     "q": "The dentin in a tooth:",
+     "o": [
+      "Covers the crown only",
+      "Lines the pulp chamber only",
+      "Is the soft tissue",
+      "Forms the bulk of the tooth beneath enamel and cementum"
+     ],
+     "k": "D",
+     "explanation": "Dentin lies beneath both enamel and cementum and forms most of the tooth.",
+     "lv": "e"
+    },
+    {
+     "q": "The pulp chamber is bounded incisally by:",
+     "o": [
+      "The roof of the chamber, with the pulp horns",
+      "The cervical line",
+      "The cementum",
+      "The apical foramen"
+     ],
+     "k": "A",
+     "explanation": "The chamber roof carries the pulp horns beneath the cusps or lobes.",
+     "lv": "m"
+    },
+    {
+     "q": "A tooth with prominent mamelons that have not been worn away usually has:",
+     "o": [
+      "A small pulp chamber",
+      "Prominent pulp horns",
+      "A closed apex",
+      "No pulp horns"
+     ],
+     "k": "B",
+     "explanation": "His text ties prominent mamelons to prominent pulp horns.",
+     "lv": "m"
+    },
+    {
+     "q": "The number of teeth in the deciduous dentition is:",
+     "o": [
+      "28",
+      "32",
+      "20",
+      "24"
+     ],
+     "k": "C",
+     "explanation": "Two incisors, one canine and two molars per side, 20 in all.",
+     "lv": "e"
+    },
+    {
+     "q": "Deciduous teeth differ from permanent teeth in that they:",
+     "o": [
+      "Are larger with straight necks",
+      "Have two roots in every case",
+      "Have no pulp",
+      "Are smaller with a more constricted neck and more bulbous crown"
+     ],
+     "k": "D",
+     "explanation": "Deciduous crowns are bulbous with a marked cervical constriction.",
+     "lv": "e"
+    },
+    {
+     "q": "The roots of deciduous teeth are:",
+     "o": [
+      "Thin and flared to make room for the permanent tooth germ",
+      "Absent",
+      "Thick and straight",
+      "Fused to the bone"
+     ],
+     "k": "A",
+     "explanation": "The flared thin roots leave space for the developing permanent successor.",
+     "lv": "e"
+    },
+    {
+     "q": "The first deciduous molar differs from the second mainly in:",
+     "o": [
+      "Number of roots",
+      "Form, the first being more incisor-like in its mesial portion",
+      "Eruption time",
+      "Size only"
+     ],
+     "k": "B",
+     "explanation": "The first deciduous molar has a molar-like distal part and an incisiform mesial part.",
+     "lv": "m"
+    },
+    {
+     "q": "Which deciduous tooth most resembles its permanent counterpart in form?",
+     "o": [
+      "The deciduous central incisor",
+      "The second deciduous molar",
+      "The deciduous canine",
+      "The first deciduous molar"
+     ],
+     "k": "C",
+     "explanation": "Deciduous canines resemble the permanent canines closely.",
+     "lv": "e"
+    },
+    {
+     "q": "The mandible consists of a body and:",
+     "o": [
+      "A single ramus",
+      "Two condyles only",
+      "A symphysis only",
+      "Two rami, each with a condyle and a coronoid process"
+     ],
+     "k": "D",
+     "explanation": "The mandible has a body and two rami carrying the condyle and coronoid process.",
+     "lv": "e"
+    },
+    {
+     "q": "The mental foramen of the mandible transmits:",
+     "o": [
+      "The mental nerve and vessels",
+      "The lingual nerve",
+      "Nothing",
+      "The inferior alveolar artery only"
+     ],
+     "k": "A",
+     "explanation": "The mental foramen opens on the labial aspect of the body, transmitting the mental nerve and vessels.",
+     "lv": "e"
+    },
+    {
+     "q": "The mandibular foramen is located on:",
+     "o": [
+      "The lateral surface of the body",
+      "The medial surface of the ramus",
+      "The condyle",
+      "The symphysis"
+     ],
+     "k": "B",
+     "explanation": "It lies on the medial aspect of the ramus and leads into the mandibular canal.",
+     "lv": "e"
+    },
+    {
+     "q": "The angle of the mandible is:",
+     "o": [
+      "The condyle",
+      "The tip of the coronoid",
+      "Where the posterior border of the ramus meets the lower border of the body",
+      "The mental protuberance"
+     ],
+     "k": "C",
+     "explanation": "The angle is the junction of the ramus's posterior border and the body's lower border.",
+     "lv": "e"
+    },
+    {
+     "q": "The coronoid process of the mandible gives attachment to:",
+     "o": [
+      "The medial pterygoid",
+      "The masseter",
+      "The lateral pterygoid",
+      "The temporalis muscle"
+     ],
+     "k": "D",
+     "explanation": "The temporalis inserts on the coronoid process.",
+     "lv": "e"
+    },
+    {
+     "q": "The condyle of the mandible articulates with:",
+     "o": [
+      "The mandibular fossa of the temporal bone",
+      "The zygomatic arch",
+      "The sphenoid",
+      "The maxilla"
+     ],
+     "k": "A",
+     "explanation": "The condyle forms the temporomandibular joint with the temporal bone.",
+     "lv": "e"
+    },
+    {
+     "q": "The alveolar process of the mandible:",
+     "o": [
+      "Is the ramus",
+      "Carries the tooth sockets and resorbs after tooth loss",
+      "Contains the condyle",
+      "Forms the chin"
+     ],
+     "k": "B",
+     "explanation": "The alveolar process holds the teeth and is reduced after their loss.",
+     "lv": "e"
+    },
+    {
+     "q": "With age and loss of teeth, the mandibular alveolar process:",
+     "o": [
+      "Becomes denser only",
+      "Does not change",
+      "Is absorbed, reducing the height of the bone",
+      "Grows taller"
+     ],
+     "k": "C",
+     "explanation": "His slide describes reduction of the bone with loss of the teeth.",
+     "lv": "e"
+    },
+    {
+     "q": "In the deciduous dentition, the enamel is:",
+     "o": [
+      "The same thickness",
+      "Thicker",
+      "Absent",
+      "Thinner than in permanent teeth"
+     ],
+     "k": "D",
+     "explanation": "Deciduous enamel and dentin are thinner, with larger pulps.",
+     "lv": "e"
+    },
+    {
+     "q": "The pulp chambers of deciduous teeth are:",
+     "o": [
+      "Relatively large compared with the crown size",
+      "Very small",
+      "Absent",
+      "The same as permanent"
+     ],
+     "k": "A",
+     "explanation": "Deciduous teeth have proportionally large pulp chambers with slender roots.",
+     "lv": "e"
+    },
+    {
+     "q": "Deciduous incisors are described as having:",
+     "o": [
+      "Two cusps",
+      "Straight labial surfaces with little labial convexity",
+      "Deeply convex labial surfaces",
+      "No cingulum"
+     ],
+     "k": "B",
+     "explanation": "Deciduous incisor crowns are flatter labially and more bulbous cervically.",
+     "lv": "m"
+    },
+    {
+     "q": "The mesiodistal width of deciduous teeth compared with their permanent successors is:",
+     "o": [
+      "Always smaller",
+      "Not measurable",
+      "Greater in the molars, so the deciduous arch is longer",
+      "The same"
+     ],
+     "k": "C",
+     "explanation": "Deciduous molars are wider mesiodistally than the premolars that replace them.",
+     "lv": "h"
+    },
+    {
+     "q": "Which permanent tooth replaces the deciduous second molar?",
+     "o": [
+      "First premolar",
+      "First molar",
+      "Second molar",
+      "Second premolar"
+     ],
+     "k": "D",
+     "explanation": "The second premolar replaces the second deciduous molar.",
+     "lv": "e"
+    },
+    {
+     "q": "The deciduous canine is replaced by:",
+     "o": [
+      "The permanent canine",
+      "The lateral incisor",
+      "A premolar",
+      "Nothing"
+     ],
+     "k": "A",
+     "explanation": "The permanent canine takes the deciduous canine's place.",
+     "lv": "e"
+    }
+   ]
+  }
+ ]
+}
