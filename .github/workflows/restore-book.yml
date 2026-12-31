@@ -1,0 +1,19 @@
+name: restore-book
+on: push
+permissions:
+  contents: write
+jobs:
+  restore:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fetch and commit the book PDF
+        run: |
+          mkdir -p book
+          curl -sSL -o book/dental-anatomy-book.pdf "https://raw.githubusercontent.com/mankh-dev/dental-terminology-quiz/89e8a17/book/dental-anatomy-book.pdf"
+          wc -c book/dental-anatomy-book.pdf
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -f book/dental-anatomy-book.pdf
+          git commit -m "Restore book/dental-anatomy-book.pdf" || echo "nothing to commit"
+          git push
