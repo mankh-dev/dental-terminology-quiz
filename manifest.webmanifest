@@ -1,0 +1,20 @@
+{
+  "id": "./",
+  "name": "Dental Anatomy — DDA101",
+  "short_name": "Dental Anatomy",
+  "description": "بنك أسئلة DDA101 لعبد الرحمن خليفة — ٤٠٠ سؤال على منهج تشريح الأسنان.",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": ["standalone", "minimal-ui"],
+  "orientation": "portrait",
+  "background_color": "#f6f5f2",
+  "theme_color": "#0e6f66",
+  "icons": [
+    { "src": "./icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "./icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "./icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
